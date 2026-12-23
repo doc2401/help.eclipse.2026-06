@@ -1,0 +1,2947 @@
+Signature-Version: 1.0
+Created-By: 11.0.24 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: x/vcNiSwm8BMGF8b+UWnK63YLv50x+qf90P3upaNNGM=
+SHA-256-Digest-Manifest-Main-Attributes: W+Ixi306mIueOw7xC6nGLUrynRNOmhf
+ BJtCpgDKTtTk=
+
+Name: guide/images/plugin_editor/dependencies_analysis.png
+SHA-256-Digest: 9UswyYM879Ygyu/UDWjhCKJgcO7oBl3AGbCcsBBdnyM=
+
+Name: guide/images/simple_cs_editor/section_sub-step_view.png
+SHA-256-Digest: hsqLkqOlk+24f7CA/dWTKFmoqmkKXzubbChQPD5DsAQ=
+
+Name: reference/misc/api-usage-rules.html
+SHA-256-Digest: ReQKO/4FijnIRhZP7QkfPyWIBerWd08relIBNyAYZbY=
+
+Name: reference/api/org/eclipse/pde/core/package-use.html
+SHA-256-Digest: 08D3FEnLrK7dfPtr48/p8W3HTLf79wLD7k1RgDxHNZY=
+
+Name: guide/images/new_wizards/site.PNG
+SHA-256-Digest: RKY4DLdwW6jlkS5yVzEc+Dg3UVX+ODTBkQ0W26K9d34=
+
+Name: guide/images/schema_editor/section_element-details_1.png
+SHA-256-Digest: gax5UljWXeRyYqMb7RnvRKdqHvrv63QUCJMu1JNhCQg=
+
+Name: guide/tools/views/target_platform_state.htm
+SHA-256-Digest: HFVxiMCGg+/xGcgfi9VwFMKw95kmuc/JoqwDjAjdQKA=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/NoImplement.ht
+ ml
+SHA-256-Digest: M2K9Tcn6O3sdJEuCsf7jf6Jg9rpeDWn5SCBb+KJW/bc=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/TemplateField
+ .html
+SHA-256-Digest: fhTAncfIri8JquewsmR0Zst5VBzG9BmOZPH6AWArOQk=
+
+Name: guide/tools/preference_pages/compilers.htm
+SHA-256-Digest: 0ih1BZcqhHCOHS2zA587uuy9qZEm8sHk83AffvUrzNc=
+
+Name: guide/images/product_editor/configuration_features.PNG
+SHA-256-Digest: kEw2hGBvpCUnX6Ricl3gpf9s6EEtHyQyO71GbNT5Wi8=
+
+Name: tasks/pde_p2_builds.htm
+SHA-256-Digest: GTSaGarD4FxGslQiR8OjsKxy2PSFN/31cNVlAa+8ASs=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginAttribu
+ te.html
+SHA-256-Digest: hcQ9+alX7Fshb38mEaYy6X9ritPjhqjSO+neYLyDQbA=
+
+Name: guide/images/launchers/launcher_equinox_settings.png
+SHA-256-Digest: bmEzKcb4Iw67AmhGHUI0SgSBT+E2WtuGzU7HMzaq6QA=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/BundlesTab.html
+SHA-256-Digest: ao7UY22L9svSpRW6IzpgJjnhnImePzJcS5jDlSMoWew=
+
+Name: tasks/api_tooling_options.htm
+SHA-256-Digest: iEPqblLuhtHxp6bKDoFxjtmrBciZJXbHbGlGfFYO6Nw=
+
+Name: guide/images/new_wizards/plugin_content.PNG
+SHA-256-Digest: TxMK5j11lJgOAYKQxwlPrs82xG4e4dXClp03jny1qOU=
+
+Name: guide/images/product_editor/branding_window.png
+SHA-256-Digest: i97DUe/4nKTBLc60xhcorph/RWWOxg78MHrG0FIau0U=
+
+Name: guide/tools/launchers/plugins.htm
+SHA-256-Digest: ugRskQKytQ2ZyS1NVPYsstYoOIR5OAjJXB2X04f+2MI=
+
+Name: guide/images/plugin_editor/dependencies_required.png
+SHA-256-Digest: 8PlBiF8s9tVNNoVYCeiNDvSZ3J+nMMXbl+ue8xtrLOg=
+
+Name: guide/images/launchers/launcher_junit_test.png
+SHA-256-Digest: vALEpWg+hbXWEX5Y3Tz3f2TovKQeelUYj8vW6FpXC7M=
+
+Name: guide/images/plugin_editor/runtime.png
+SHA-256-Digest: 1U+TGPh7S0XMiFz/jVEsohlk2TYnljW7o4B3kvFSo98=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/AbstractLauncherTab.html
+SHA-256-Digest: ePZfn/WQTLVz7IoovuAlCHf8D4k+tzyk/g3PSfZC0gg=
+
+Name: guide/images/schema_editor/section_element-reference-details.png
+SHA-256-Digest: NZ6wzD/lgiQGATzoX0pgXtuRoINrYhiRDiS2pZboEFk=
+
+Name: reference/api/script-dir/jquery-ui.min.css
+SHA-256-Digest: hpSfB/sQey1MJyXRFS94vqfyHMJCbwjUCbjPBzaJEaU=
+
+Name: reference/api/org/eclipse/pde/ui/package-summary.html
+SHA-256-Digest: OA7ozPoS+bkyRgv12heC4tL+SEoYnhhHjq7ceyQZPjg=
+
+Name: reference/api-tooling/ant-tasks/analysis-reportconversion-ant-task
+ .htm
+SHA-256-Digest: Qmp+s50XKNGyIN9nU/1p8WQJKwAet0q4ECBTc2+cFgg=
+
+Name: guide/images/new_wizards/feature_patch.PNG
+SHA-256-Digest: ipFEk9RUsRJxKQOLHMBpEZU02GgnxbKBjbJbdqioRjw=
+
+Name: guide/images/new_wizards/new_wizards_projects.png
+SHA-256-Digest: jeG0OIhkT+7OfIOs7ljeR2cb0EtNkXdTv/ttVs7WIl4=
+
+Name: reference/api/org/eclipse/pde/core/IEditable.html
+SHA-256-Digest: gSdlVSy1O/LdsesFrPXRCTZBb3CKmv/I/LTBO65/kmk=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/TargetFeature.
+ html
+SHA-256-Digest: cA+5HtFqqmrhADQdsdsxxzSirXYtdWGSzFbbpXNL22E=
+
+Name: guide/images/tasks/import-from-active.png
+SHA-256-Digest: seBYLmSDriIDVesNXM8OCf7sLHQsUzcr+k+8mzphyRU=
+
+Name: reference/api/org/eclipse/pde/launching/EquinoxLaunchConfiguration
+ .html
+SHA-256-Digest: t5XwLx1rXeEWJQZYb+XekHfXEN3q/7EAJaEd4mSVswE=
+
+Name: guide/tools/launchers/arguments.htm
+SHA-256-Digest: tCN3xMcs2pLRqh0iwJVWMB6IrHSGajwSmnlMYk7HYHo=
+
+Name: guide/tools/project_wizards/fragment_structure.htm
+SHA-256-Digest: +y6NgP1a96FpZmXVtqJPTjtHvIZTmAgEfet+po03WfI=
+
+Name: guide/images/plugin_editor/internal.svg
+SHA-256-Digest: 2sR/n0gS+6CFfcFs1kTMTr5HHnUNyJiRB/gGVyo+tSs=
+
+Name: guide/images/simple_cs_editor/section_help_details_none.png
+SHA-256-Digest: 4Gwm/9JnC/SMaYUEI4VcvMUjOAM+Hr8D1b9s0ry6hVg=
+
+Name: guide/images/target_shared/move_target_wizard.png
+SHA-256-Digest: K5uK6OILxFX+uJ7vmvZ7sQ1Yr4eudw4oQQJ3YaBSlYQ=
+
+Name: reference/api-tooling/images/api_tooling.png
+SHA-256-Digest: 8e4G/d/i+leuK69MaPWEPEits/XlzwU1jEsRh5gFR5w=
+
+Name: reference/api/org/eclipse/pde/core/target/package-use.html
+SHA-256-Digest: NQvU2m8LKsDn35BUe4PD2MQt657v76YqiVqgB0fMprA=
+
+Name: reference/api/org/eclipse/pde/ui/IBasePluginWizard.html
+SHA-256-Digest: PmEH8jktUHsmVrQ3NZn4IsRHp0T6VTlUfB49mUSiK0c=
+
+Name: reference/api/org/eclipse/pde/core/project/class-use/IRequiredBund
+ leDescription.html
+SHA-256-Digest: aqTK14vVEJOvyYcC3PKfRHVSkUNoEmsZGcTzsPpjsps=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IExtensionsMod
+ elFactory.html
+SHA-256-Digest: PKKeroXyM+7MB+nm2IEc2MLV1SMmZVv+1y0v0DWzbRY=
+
+Name: guide/images/plugin_editor/dependencies_imported.png
+SHA-256-Digest: +6pnZa//q39QCTSJTWa51fpfVGPV+CwlE0tzcQXDXC4=
+
+Name: reference/api/index-files/index-3.html
+SHA-256-Digest: Isz5poMG8VFtVTzn/++EtrYMUbsJA0XbB0KxE8B9Y3I=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPlugin.html
+SHA-256-Digest: 0kpuf2zh0IDZholK7o9kwvPWTjllWSdxZFcQPGipYo4=
+
+Name: reference/api/org/eclipse/pde/ui/target/ITargetLocationUpdater.htm
+ l
+SHA-256-Digest: skBF0GF7pMGOFC2jFZ6zXoRSKdp5Huabhq98+uxdaec=
+
+Name: tips/images/pde-disable-analysis-builder.png
+SHA-256-Digest: 1Zn777c6YA5Fmlfj7HCwPdaDMv6Nl3rzI4McHnlagVc=
+
+Name: guide/tools/launchers/eclipse_main.htm
+SHA-256-Digest: fz2GXDQmgVkt5061XzMO5hxdMN+34FkOFHMKQi6KaYU=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/PluginsTab.htm
+ l
+SHA-256-Digest: LLjdFtdNJazhs/qBIe87gANc/PBKjiNWFPbFNzGpakM=
+
+Name: guide/images/plugin_editor/runtime_classpath.png
+SHA-256-Digest: 67TqkzFQZcsYkfmjUGBWxNxskBlCBMZCl+gtLGw9J24=
+
+Name: guide/images/views/plugin_1.png
+SHA-256-Digest: meB2f8DsZDB5pjVxye1K0M/NYDchPZE/Xi+C0NahrY0=
+
+Name: guide/images/new_wizards/product.PNG
+SHA-256-Digest: 4GW8HQFztlkOLVYRyFWItZzXFXtYjJOgHyzsWq3YJWo=
+
+Name: reference/api/org/eclipse/pde/core/IWritable.html
+SHA-256-Digest: yLtiY3S5KLAbfhmRUtu5Sqe5YrkmwHS2X7U56/kGzK8=
+
+Name: reference/extension-points/org_eclipse_ui_trace_traceComponents.ht
+ ml
+SHA-256-Digest: IdiOJ5sioZSENCcFjRiu/OQSC3onGaoXwF979raB0v4=
+
+Name: reference/api/script-dir/jquery-3.7.1.min.js
+SHA-256-Digest: isAyyqp+jY29uQ/OqKydOcTfHbRpnXNE0VbSQgNUIIw=
+
+Name: guide/images/new_wizards/plugin_customize.PNG
+SHA-256-Digest: ZuUXcGwFLFYteFxLtbMDsPBiwZAaUfq8zXSgGuZ08o4=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/ITargetHandle.
+ html
+SHA-256-Digest: KTKdvSSDxQD3i5zr6ErEj/whx1vVKEVgb7qmkkAzE9w=
+
+Name: guide/tools/editors/composite_cs_editor/page_cheat-sheet.htm
+SHA-256-Digest: s/ARfoMC5vSHyHAn/QEPSYRXqPtaijjYMCODDCcH7zs=
+
+Name: reference/api/org/eclipse/pde/core/build/package-use.html
+SHA-256-Digest: Xm9zMZvVhqsiWqMnnYgi0e4thIG5vMklmqy+2ZpEtaM=
+
+Name: concepts/extension.htm
+SHA-256-Digest: +LR/xnikM/SHG7qpDR2UjAifdwF91J/U0oG9BfREUMk=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/IPDELauncherCons
+ tants.html
+SHA-256-Digest: /+qa5OuJFQos9DopdsEfzcTynexdlm9YkCAoNp95gzw=
+
+Name: guide/images/launchers/launcher_eclipse_tracing.png
+SHA-256-Digest: WbA9BNKwMzWY3bo0qh6DpwmSqlHjgHpqkU+rz/e1f2Y=
+
+Name: reference/api-tooling/propertypages/ref-filters-prop.htm
+SHA-256-Digest: ZAaYSlqA8lK2Qpvinh+Xl5HGYIsAOUeB2bHsN4ksFtI=
+
+Name: guide/images/export_wizards/options_plugins.png
+SHA-256-Digest: xUPyidnh2DtqQszM6SgdM9h1V+stGYIdM4VQQb6rvig=
+
+Name: reference/extension-points/org_eclipse_pde_core_pluginClasspathCon
+ tributors.html
+SHA-256-Digest: gzsZodaurIoBS/7oA6unN8Z/ASBXdzaVKaJvG+RtEk4=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IExtensionsModel.html
+SHA-256-Digest: OkwDMdT5XWFHdzpz4A1ASUKgKohTpXQhhEl9+oJB4H8=
+
+Name: reference/api-tooling/images/api-use-pattern-wizard-archive-page.p
+ ng
+SHA-256-Digest: iEyhxvuDEPJXa+CmOLyqUq7j3TYWGPx7JfAybNpXG24=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/TracingTab.htm
+ l
+SHA-256-Digest: tBIIt/ayOaKkuPfSKRRXA5z+rgO4DQoKFUQAgUuLkoQ=
+
+Name: reference/api/org/eclipse/pde/core/build/package-summary.html
+SHA-256-Digest: 6s3wFe9WNtqIDBJ+hHSOM/O7jsfNxPWWFwJQNENEgCk=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/NoOverride.htm
+ l
+SHA-256-Digest: qmJr7gm/p8xPE+0eE0P6O6Ot+kn3lWtq7lY8pbk6+xo=
+
+Name: guide/images/schema_editor/section_description.png
+SHA-256-Digest: ZDv+NV7FN90C7BkvJ/2iEgzRyumFXDIsRa6no7oD5JU=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/NewPluginProj
+ ectFromTemplateWizard.html
+SHA-256-Digest: c/zo4iv/R4YVE3mHgVn/6evKZ+63ZE2hTxz+a7g8LhI=
+
+Name: reference/api/org/eclipse/pde/core/project/class-use/IBundleProjec
+ tDescription.html
+SHA-256-Digest: dvwDNORQybgpNVm/pCSVJVgVbw3DcG3VKX1gGm8NiO4=
+
+Name: reference/api-tooling/images/error_ovr.gif
+SHA-256-Digest: 0dCf76lHKcmMRj7N95IoiO3zz+gAsCMNttmb2pk4urM=
+
+Name: reference/api/org/eclipse/pde/core/build/IBuild.html
+SHA-256-Digest: Q6q5D1BGx9QslMohzT2tExg4TEdsD3ktbgtoXU9unv0=
+
+Name: reference/api/org/eclipse/pde/ui/templates/AbstractNewPluginTempla
+ teWizard.html
+SHA-256-Digest: 29jxtyNtIny+XIOZ2+JxQcwC87SnIPfxMX8uOI1i1Lg=
+
+Name: reference/api-tooling/images/errorwarning-prop-page.png
+SHA-256-Digest: pPkSVZ+aal52CiGb209/XAxOaj7JNshqHTUzAqHA9g0=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/PluginRegistry
+ .PluginFilter.html
+SHA-256-Digest: sx1YRnJkTV373jcbyIxuCY+63ezTYOrtCpMJ3C4gj9k=
+
+Name: guide/images/toc_editor/link_details.png
+SHA-256-Digest: G9xWEuq6NhuJIxchUld2DiSB5E3bzmxsYmRAGM82WkM=
+
+Name: reference/api/org/eclipse/pde/core/plugin/PluginRegistry.PluginFil
+ ter.html
+SHA-256-Digest: XKAUChKNIsPJyJ1GwAcO/NUCURG2xz6MQjowXIQDivE=
+
+Name: reference/api/org/eclipse/pde/core/project/IBundleProjectService.h
+ tml
+SHA-256-Digest: HFMEKqKh4J7/+2tfXh42plFharpcVl1RdC0tyD1kaok=
+
+Name: tips/images/pde_show_command_line.png
+SHA-256-Digest: bvFQWKYQchp8EG2/nNlIqwddm6pQIyYH2lWL0EefX/8=
+
+Name: concepts/target.htm
+SHA-256-Digest: O3T11FnXfOO0BNyLCmD650968QjYt98v77icyTsdofg=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IPluginFieldData.html
+SHA-256-Digest: DmeZDbeQ22HdIj/ekzGeX8WBrqYZIVwf+GDN22eXY6g=
+
+Name: guide/images/new_wizards/site_explorer.PNG
+SHA-256-Digest: 3LmGd2TTB6UuI3c/yEkR8e8A24HznhaCGxRUDCqQ3hg=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginModelFa
+ ctory.html
+SHA-256-Digest: XH2bQQ3Brb8MpxOiqMFuyy7RY8Qsb6CDbc9XOBBMWv0=
+
+Name: guide/tools/launchers/tracing.htm
+SHA-256-Digest: N7T4VRmpoijszu8s7vnsemyT8Fmlz7wyX2bg8ElFhto=
+
+Name: guide/images/new_wizards/feature2.PNG
+SHA-256-Digest: FsncYS+aSy72QkPhiAM8iRlgDgn89qWEWrDk5BUvdC0=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/TargetEvents.h
+ tml
+SHA-256-Digest: +XOyr7O3MDdAozEtGfuYZfp0d/wtH/RBw5IR5lagUU4=
+
+Name: reference/api/legal/jqueryUI.md
+SHA-256-Digest: nua55taxszrl9wh4Fm6SAevQORFBzlfgqFnVYO/HXjI=
+
+Name: guide/tools/file_wizards/new_toc.htm
+SHA-256-Digest: WxgjuR+RWYwrRiwJGeBFtCKUrc2mllwo1EBQRCtOJB0=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/TemplateOptio
+ n.html
+SHA-256-Digest: hAbHb3qG+Sns0uG34Pgxky+lxoO5j1pYKkdEKfVQDtk=
+
+Name: reference/api/index-files/index-16.html
+SHA-256-Digest: 9A++Sa/9syoWQ1t2p78B+Zz9Cu5RFwzWWHyuWCoowRU=
+
+Name: guide/images/product_editor/configuration_file.png
+SHA-256-Digest: iIlyP5LcIGdmdGKhDPFQ2lN5OD2PgklwWBmb94aaX10=
+
+Name: reference/api/org/eclipse/pde/ui/templates/AbstractChoiceOption.ht
+ ml
+SHA-256-Digest: CA+2pgyEW4W5THCVJtZJuabTm39yZf1qJA8th7i9GTo=
+
+Name: guide/images/feature_editor/information_description.png
+SHA-256-Digest: g1yJa66HaKXL/Dxc5IRdMKtnyXSFrAxrt2tcv60l6/Y=
+
+Name: guide/images/launchers/launcher_eclipse_plugins.png
+SHA-256-Digest: +i1dWe1GCC8oKoG5ERCyE7WjHAlgDAoL1XVf0dCDIbI=
+
+Name: guide/tools/pde_actions/task_wizards.htm
+SHA-256-Digest: zl3UTJPupyL8OaELvz0xHNZ4+mz0VOzbD/82JOWJ/ck=
+
+Name: reference/api/org/eclipse/pde/build/class-use/Constants.html
+SHA-256-Digest: MHiqWIOKLgK3J++0VeQlJJyhXuyT4gd0fdmNrfocHOM=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/EclipseLauncherTabGroup.
+ html
+SHA-256-Digest: 8RxDaa1IfnrMjiMB25yvWGuJYTbxF6StdiNaqEaI0gk=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IModelChangedEvent.ht
+ ml
+SHA-256-Digest: fyUHkm5b9F9LZoc9E2qQJSzrn4/yX0rWWddXId4GT6o=
+
+Name: guide/images/target_shared/target_file_location_wizard_finish.png
+SHA-256-Digest: q8CK+6Z+Be8TTUlF/bdez+cKR5quA1EkMMXKHpmujAo=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IWritable.html
+SHA-256-Digest: uqtHZ/7K7Z86miao5AvlQefgO/RPzCU/qF08FqtgylU=
+
+Name: guide/images/plugin_editor/overview_execution.png
+SHA-256-Digest: H8fZbt5g0rjjvEnNNOUmGQNjfmbiosILD9Gu70VyR7s=
+
+Name: guide/images/tasks/api_filter_properties.png
+SHA-256-Digest: 4cKLPXdC+W47CoI3svGY57kyEsXqBzfBNMGcXE0prqQ=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IExtensionWizard.html
+SHA-256-Digest: o5nnDHirYzr57ePsDiWmKjsyyXnqW3aV4H2d7ITaevU=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IFragmentModel
+ .html
+SHA-256-Digest: wK9yHJnFm+AQnx2ph+H44VYGo8Ne5k0IOcsRFox7yKU=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/ITargetPlatfor
+ mService.html
+SHA-256-Digest: GJhv/RcA8xPJaa60YiYpqUur4h+6gve6lRDmugjbFsM=
+
+Name: reference/api-tooling/quickfixes/ref-api-api-filter-qf.htm
+SHA-256-Digest: wHQBQ4rYHtw3mmc6w7zo/aK2zPgJdGDXkTu8N8ythBY=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginLibrary
+ .html
+SHA-256-Digest: xJe4/vch0Nu5/mRLSUBRuG9g9ZRr4+PK0F6+z2ilFQ0=
+
+Name: guide/images/toc_editor/book_details.png
+SHA-256-Digest: XiTktAdERxpgddfQ/WFiozVSrU3oR81aixKqiUB9Kho=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/class-use/NoEx
+ tend.html
+SHA-256-Digest: fa9blH5ydt8UPLXv+FV4uapQRM0WkL2zigFdcjSH92A=
+
+Name: reference/api/org/eclipse/pde/core/IBaseModel.html
+SHA-256-Digest: gtGEQdpP9/o24BYFXy4bm9WqZHGHkACGujMwo1awG7U=
+
+Name: guide/tools/target_shared/import_arguments_dialog.htm
+SHA-256-Digest: /aiju+S+KQ1a57+gMPZErsiWm578eFdN9ocKBuNp8/I=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/NoExtend.html
+SHA-256-Digest: aL6e4IyHxQM0wFNmJvsZHhha9vcqefqfwsm/k/6fc2M=
+
+Name: guide/images/simple_cs_editor/page_cheat-sheet_header.png
+SHA-256-Digest: 6wapG9DSl6PZ8BszLIeDbNAVJ1TNbEnvLs1QF2PKla0=
+
+Name: concepts/plugin.htm
+SHA-256-Digest: POgkEUaNJV8QyW3WZWxRwlJfB4e9ffDyATeI5r6CAhw=
+
+Name: reference/api/org/eclipse/pde/launching/OSGiLaunchConfigurationIni
+ tializer.html
+SHA-256-Digest: PaKc8QSJeoqeDNFxRXu4YrUu2Lfb3EyQC8nyLKS0FWo=
+
+Name: reference/api-tooling/images/api_options_usage.png
+SHA-256-Digest: xKOeKHfSLl/IP2ylYylBOmXl2r+V2lWdDgefvUID3lQ=
+
+Name: reference/api-tooling/wizards/ref-api-compare-wizard.htm
+SHA-256-Digest: 8JUozCVqeUE673wJ3buT5sDxEsDYv6h9soikZBEc/io=
+
+Name: guide/images/pde_actions/externalize_strings_selection.png
+SHA-256-Digest: 45Ip9gVDiOkH+yACS7PR+VXAgnwNL/IxSNCvBqfrM6E=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/JUnitLaunchConfi
+ gurationDelegate.html
+SHA-256-Digest: R+7PllZc97iZkicPvZSvTg7LGML4nJZ+nYcqjpxcQJI=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/OSGiLaunchShor
+ tcut.html
+SHA-256-Digest: Y1JlDa3LkmL1lH/uI60gTg2paz4nU64Dg+r9Wn57994=
+
+Name: guide/images/views/plugin_dependencies_hierarchical_callers.png
+SHA-256-Digest: WlTmcMV0kNdduR5PckIfHr2JvDkMoOOXRgsoOwLVoXg=
+
+Name: reference/api/org/eclipse/pde/launching/JUnitLaunchConfigurationDe
+ legate.html
+SHA-256-Digest: 3ON07t38Optyk6bW/toXRSapVGqLrwThqCbDjpmGeQE=
+
+Name: reference/api/org/eclipse/pde/core/IPluginSourcePathLocator.html
+SHA-256-Digest: +Dsvi/EZl09dSc9piUPcmfrBKxTaTTwMvZaY6ZE1ITE=
+
+Name: guide/images/toc_editor/toc_anchor_obj.svg
+SHA-256-Digest: 7yBVy/mA8Qs8p7Wrj/EpTKqW9hBjtm4pPBKbJ2usBbE=
+
+Name: reference/api/org/eclipse/pde/ui/package-use.html
+SHA-256-Digest: Fqre1zQ/hJPHYK8jlfJzyfIy1T4aTjHfvA6fr/Ms/gg=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginAttribute.html
+SHA-256-Digest: m/zZ4s4B4+jO2xUzO8lH/1M15rjBdCEcaOIdMo/8h9o=
+
+Name: reference/api/type-search-index.js
+SHA-256-Digest: IVLQk8UNsCpL1vZHf4MJ3gKH6gUGWlYSX9hGl3GS6ig=
+
+Name: guide/tools/editors/feature_editor/plugins.htm
+SHA-256-Digest: Ajr8tbMH4uqfo/j0zkZl/roUFE4GTRPjNvXeLeXHnbg=
+
+Name: guide/tools/preference_pages/osgi_frameworks.htm
+SHA-256-Digest: pk6arsu2ixbEFOb6scePhd2XPEKaZO1hbWb0HOKxJ8I=
+
+Name: guide/images/simple_cs_editor/dialog_composer_details_1.png
+SHA-256-Digest: YXpVXsLBbkMwUloAXIXSNE7k4HsXCtnmu2qFCO+CV4s=
+
+Name: guide/images/target_shared/location_add_application.png
+SHA-256-Digest: 5ABbnQ+2lsmxDCrI8MIBEp/rwMXpl/GN1tF0TQYnJaY=
+
+Name: tasks/pde_p2_configuringproducts.htm
+SHA-256-Digest: /n44jt7+DbqOGG7Xf1RM8JH+3j8uKeynvOTJDzOs7/M=
+
+Name: guide/images/new_wizards/wizard_new_cheat-sheet.png
+SHA-256-Digest: UKSZzkIiXF3GMGJdNRC+p7tDJL+eq2vw+CB8sP6FqP4=
+
+Name: guide/images/composite_cs_editor/section_enclosing-text.png
+SHA-256-Digest: +0nYIbL7wXNALUWu+Ti+Bj+UJ3Apq0yCmK2oJdf61LE=
+
+Name: guide/images/product_editor/configuration_plugins.png
+SHA-256-Digest: TQR5nmtih8bdV+ivCKqufOqu0xyS34S89AoPTABU8TM=
+
+Name: guide/images/feature_editor/dependencies_required.png
+SHA-256-Digest: AUTN9YbBEPFfNwvw4TXSZ3pU5FiIB2ZvB8GtKQaxowQ=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/LoadTargetDefi
+ nitionJob.html
+SHA-256-Digest: uZkWsiEZ89fmByy+Wmh0CK2gypXqRwqNlyeb2Djm84I=
+
+Name: reference/api-tooling/actions/ref-apitooling-setup-action.htm
+SHA-256-Digest: iqswy2StBz0lqbMdCv4FTqocvOkSOptk/RntuB+EPKo=
+
+Name: guide/images/tasks/import-version.png
+SHA-256-Digest: H98ePpBncajq73JXKDk4cSqDvqaori95wzxsvAf5Hdw=
+
+Name: reference/api/legal/ADDITIONAL_LICENSE_INFO
+SHA-256-Digest: Uwz6VM/jGlRg3UWxJQiE2gFXLsnYT+WEY689DT2S2KU=
+
+Name: guide/tools/target_shared/location_add_wizard.htm
+SHA-256-Digest: JTvOMapPuaK/i8R9CsFC6W4V6yyI35zvcQjT47C9OrY=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/package-summary.html
+SHA-256-Digest: HKn1xhtdleoM4lnjPrY81z7LY4+aaX1HW/V4w7eXABU=
+
+Name: reference/api/legal/LICENSE
+SHA-256-Digest: bkJYZWv7uKr6cI+xA/O/A7usJCe+iAqr6Sk77abUSgY=
+
+Name: guide/images/preferences/editors_manifest.png
+SHA-256-Digest: GuSC9GIxxqezTn9K4xsyNDOlx0UedJyLKAOIZm4YYa0=
+
+Name: reference/api/org/eclipse/pde/build/package-use.html
+SHA-256-Digest: TIPLFbdQo/PAXjB5CeY5wInqAyB1qeC9Ig121zTcrZY=
+
+Name: reference/api/org/eclipse/pde/core/target/NameVersionDescriptor.ht
+ ml
+SHA-256-Digest: A7Lf256TnXQfppUPrhcWPwtmJWHl7xG5ruFGRbO1/qQ=
+
+Name: guide/tools/editors/manifest_editor/build.htm
+SHA-256-Digest: VmSYDJ/bi57sYScy/BUFcIx6irEL6E6wIRel1dfZf/c=
+
+Name: reference/api/index-files/index-2.html
+SHA-256-Digest: ED6J7Ywpj7sxsNeMze+dzF/dqMoghjdlVKUh78aFP7k=
+
+Name: reference/misc/index.html
+SHA-256-Digest: LnP797V4VTrTQxIiJTJPsasAgypCS6qiMsx14a8/CyU=
+
+Name: guide/images/export_wizards/options_features.png
+SHA-256-Digest: ddpeHAGywo1F5Fszu16o7ZfSXRUsfuaW+PIQ3ezemLw=
+
+Name: guide/tools/preference_pages/editors.htm
+SHA-256-Digest: wAfIe0VpIlKnMt/gawB3pvNw+KMCfuKx1xlzaN/cpN4=
+
+Name: guide/tools/editors/simple_cs_editor/section_title.htm
+SHA-256-Digest: tZ6H1unrsSSIhW9nC4qzQro4FR1iM1lLLzWJnRJ+lh8=
+
+Name: reference/api-tooling/images/baseline-qf-dialog.png
+SHA-256-Digest: o0e7H57j3JgEBv2L1XYHKhkZN67Z7r6M0mHzmZcezy4=
+
+Name: guide/tools/editors/product_editor/licensing.htm
+SHA-256-Digest: LsnJ9qMxnjrjB4NzMuefo1v1otxdF5ZxGpzyyyJM8kc=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/NameVersionDes
+ criptor.html
+SHA-256-Digest: yFfw6DB0wZX1lYiE51zjqPZuOxpf6IGydzmzytCGA+A=
+
+Name: guide/tools/editors/simple_cs_editor/section_help.htm
+SHA-256-Digest: HxIEWsRfXdlJLmm6arN2EtH429z2+mbyPSziK/SQ0bM=
+
+Name: reference/api-tooling/wizards/ref-api-use-dialog.htm
+SHA-256-Digest: OFCVDJUg5KzKmwZY4IIXlzNFMdZ2ZkrGJyvSkeDnHmc=
+
+Name: guide/tools/launchers/equinox_launcher.htm
+SHA-256-Digest: TB8Ow9pd6n5g1x5VKw4rD52RFHNUj/niojgSDZhKfNI=
+
+Name: guide/images/pde_actions/plugin_tools_menu.png
+SHA-256-Digest: 8lroOXmup6Z9YsyyqjXuV2iPiXlCMiCaiwPcM4wYEpY=
+
+Name: reference/extension-points/org_eclipse_pde_build_fetchFactories.ht
+ ml
+SHA-256-Digest: mPfDBhilQGFlpJxBJkfDrg0nLjWPIQU9hY0lI37BW7g=
+
+Name: guide/tools/project_wizards/plugin_content.htm
+SHA-256-Digest: 2kY1PwYnD2BeUugeaJfAv+N2ybTw0YWIAmj4XAmMd84=
+
+Name: reference/api-tooling/images/success_ovr.gif
+SHA-256-Digest: 9ENwM/c+i081EndR9qDtDBOCWqCVls+JdSWMTYTtHaU=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/AbstractPDELau
+ nchConfigurationTabGroup.html
+SHA-256-Digest: z61btHD9Eib3TO2Hz1kdnxM+IKcT8cRFpl0HkRMsnzc=
+
+Name: tips/images/eventSpyMenuAndShortcut.png
+SHA-256-Digest: kodFFWUiiiPGee1uoAFp/n6rRekiMi61b9iDPSRGgvo=
+
+Name: reference/api/org/eclipse/pde/core/plugin/ModelEntry.html
+SHA-256-Digest: bKLBCMASVT40DuZnXFErPc9+HJT4szFJebScMe9CyxM=
+
+Name: guide/images/preferences/osgi_frameworks.png
+SHA-256-Digest: vUxndoRH4bJ5CWS0+ZhXH+C26iZDzl9Ara+9G9auI08=
+
+Name: reference/api/org/eclipse/pde/ui/target/class-use/ITargetLocationW
+ izard.html
+SHA-256-Digest: FAQCgo3Q0FRXEIfxB8v2NL3NNbNKjtRMZpa2X5hd2dg=
+
+Name: guide/tools/preference_pages/schema_compiler.htm
+SHA-256-Digest: xr9OKQR7Gu30AEQzUfgnKr/bwpe7Cm9vPQAvlKA8ALE=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/ModelEntry.htm
+ l
+SHA-256-Digest: 0sb6mPLqSZvg6BjOPYXttNrECXw2IWyoAN377K9HNZM=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/AbstractPDELaunchConfigu
+ rationTabGroup.html
+SHA-256-Digest: l02qjglp8Drhgw9Yqnhw5V2N4Wjnai6a08kQSeup8sc=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginImport.html
+SHA-256-Digest: AuvmQd0gG67iGmRTO85ITz4G2PZuHFssO+wBVtrQozc=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_create.png
+SHA-256-Digest: 1cLTfOoaVL6IHWXA+K9ZC7M3BS8nQd6t7RzO3QHYupk=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/AbstractLaunch
+ erTab.html
+SHA-256-Digest: IOCRVMMgwag2wr7iTnNqJnyJJs10dtJOZZiNDwXCIjQ=
+
+Name: whatsNew/pde_whatsnew.html
+SHA-256-Digest: boj9l1tT8jP4dOsQDKCzPBkqVnJUk8ycs758BK+y6qA=
+
+Name: reference/api/org/eclipse/pde/ui/templates/AbstractTemplateSection
+ .html
+SHA-256-Digest: wb4/Zsh1ldASnAHSdjEmjra0j8sdy6rfhAa0kiYtUxU=
+
+Name: reference/api-tooling/images/api-setup-wizard-preview.png
+SHA-256-Digest: 0bdCr9mfbPojlLqiLj4jDd3FVJP+ZUmqszyfvxvX71s=
+
+Name: guide/images/access_restrictions/convert.PNG
+SHA-256-Digest: 5NP+gAGot9jAAaplIsyjdtyYLSoBelhLOxyngR/U6QI=
+
+Name: guide/tools/target_shared/implicit_plugin_selection_dialog.htm
+SHA-256-Digest: +8cpwxR5MJ4JzdD/X6LiksMW86UfHKuOV7hkAWlNEq0=
+
+Name: reference/api/stylesheet.css
+SHA-256-Digest: KmF5c7vU9/F8fQt9nvPp9+/u1TqKqcOZ0QImIwG1DkI=
+
+Name: reference/api/org/eclipse/pde/core/plugin/ISharedExtensionsModel.h
+ tml
+SHA-256-Digest: gHfIi2L6VaiLxX25z2AkhNm9DC2XVjnvrp56ofhiBi0=
+
+Name: reference/api/org/eclipse/pde/core/target/package-tree.html
+SHA-256-Digest: Vnx6QVH0p1sYFQg9FHfIU3DTZyWtq7SwPwvOt8hat7E=
+
+Name: reference/api/org/eclipse/pde/core/project/class-use/IPackageExpor
+ tDescription.html
+SHA-256-Digest: 17OpyNfBMWUL/ZnMGOVlluVXosEVIx62++OGVN6flBw=
+
+Name: reference/extension-points/index.html
+SHA-256-Digest: c4eWXKwM3JDuaUFXW6BKkiJCLZInn45BMv+PjPL4g1o=
+
+Name: reference/api-tooling/ant-tasks/apimigration-ant-task.htm
+SHA-256-Digest: zWJJbiArCGkc3uvJJm6UYSKefQSASGktAyMUVp+GenU=
+
+Name: guide/tools/launchers/junit_main.htm
+SHA-256-Digest: hH6TyFq0j/VHBAUSLeg/2qD6Bh95vS2jQiA/R3EbxIY=
+
+Name: guide/images/simple_cs_editor/wizard_register_category.png
+SHA-256-Digest: uTFqVsiXeCJRWFYuOGPPTeMSZ8+ArkrgBom1LEJRbdo=
+
+Name: reference/api-tooling/ant-tasks/apiuse-ant-task.htm
+SHA-256-Digest: XBKa6xbxlN5AQphrWflWUFDG6Ku/3UlE/ROJmJWWA9E=
+
+Name: guide/images/composite_cs_editor/section_title.png
+SHA-256-Digest: UIEKDTqAbg2OBHXKmJKE7mP1C4hmy+K6r+fhMbKvkCY=
+
+Name: guide/images/new_wizards/plugin_structure.PNG
+SHA-256-Digest: x9COffywlh7qj7LiP6byJr+OihQvelFIi/nL76On3C4=
+
+Name: reference/extension-points/org_eclipse_pde_ui_newExtension.html
+SHA-256-Digest: jR1zwEoWrjyqha4EHirMLX8cI9xCj7GrKjgDc4kJkBA=
+
+Name: reference/api/org/eclipse/pde/ui/templates/TemplateOption.html
+SHA-256-Digest: //jm1ladswlf7BibQDNwb+fvH/Ztrbxk2er9jG6ccbg=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_prototype.png
+SHA-256-Digest: hb9HYJz4v8PMfbO9InpR9fOMgGkKWxjHAY8QveFdSa8=
+
+Name: guide/tools/target_shared/location_edit_site_wizard.htm
+SHA-256-Digest: OMHQM7zofs35M1/Byhp1oKGvQdYVJB1YVU+HObsjFho=
+
+Name: reference/api-tooling/ant-tasks/apiusescan-problems-ant-task.htm
+SHA-256-Digest: QVyyD9RXo3yhSj0I6Zx4lQXxugkZdGQq3AZ2RjiK9c4=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IMatchRules.html
+SHA-256-Digest: l+wQEXlJ5jf9z6NZLxUxU/zCMYiiLtGhXRd2pp8yzII=
+
+Name: guide/tools/target_shared/new_target_wizard.htm
+SHA-256-Digest: MQX6vkXBykhF+A3s3cPRq7NWpQ+4sbBtTiKfxSSVJio=
+
+Name: guide/images/tasks/shared-license-feature.png
+SHA-256-Digest: kQk8uYIx01pK6KLzxNJ2NEEs9/bTaSDuJS3ODiU2kIA=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IExtensionEditorWizard.
+ html
+SHA-256-Digest: dIH+t7u4QiQfvlCE7jKkNRZno0bpYgK4lQTInGCgaKM=
+
+Name: guide/images/access_restrictions/properties.png
+SHA-256-Digest: FARhYImJ3hcwuRNLgGuYN0OCGJEzkHk+J50QSrNwk5w=
+
+Name: guide/images/access_restrictions/visible.png
+SHA-256-Digest: d9bZGiZLJp1bzuP912oasF0seLTjTLy8zcNF3vW6pgs=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_delete.png
+SHA-256-Digest: yyTC00C/BuCHmgyL24dlfe8/aYSsPjq75D/5ka5jLyU=
+
+Name: guide/images/schema_editor/section_element-details_2.png
+SHA-256-Digest: FwlEQH0dTyijvyC2Ad++vhXlmJ2pIPPlgDW8mz03tSU=
+
+Name: reference/api/overview-summary.html
+SHA-256-Digest: SpWaWhRvbyeNVy7Vacs7I5To/Ro/D5TwqlJNrh2oKnA=
+
+Name: reference/api-tooling/images/sincetag-qf.png
+SHA-256-Digest: uYnQ1F9h5npIHxOZPITIh06EiSpPEIIZQUMYWMaD2YM=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IModel.html
+SHA-256-Digest: mfGeuc1BYCRDU80UXk0qFrMmPIJbongj7UuotEyuCyw=
+
+Name: guide/tools/preference_pages/plugin_compiler.htm
+SHA-256-Digest: GbFQSHMSxa7vJritshlxa9TokJs6ZfP9at/+05moUFE=
+
+Name: guide/images/plugin_editor/overview_general.png
+SHA-256-Digest: Lu1WacRKaeonBcOpsilvT5oEkXK0IoOut+helHlo/Lw=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IEditable.html
+SHA-256-Digest: BkwJXYb2+mXqGVh2bgcmE0AxeQGWADs5LER+JQAcJ7U=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IModelChangeProvider.
+ html
+SHA-256-Digest: RqSw0mzqOqQMyZhCqR/XNecAjybhzypKIG2k8kGtPSE=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/EclipseLaunche
+ rTabGroup.html
+SHA-256-Digest: 33mleROXSIUO6YKkt3Kr4rB6q3cZ5XzHuwia//ytVDo=
+
+Name: reference/api/org/eclipse/pde/core/IBundleClasspathResolver.html
+SHA-256-Digest: fJRl75cjWKfwOzq15cJDMWjNP5abD4gsFevKz3ysASM=
+
+Name: guide/images/launchers/launcher_junit_main.png
+SHA-256-Digest: JhwsFhS9H75so0NIoLMKIHFfEa/gEwMIjalkHJavsHE=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/JUnitWorkbench
+ LaunchShortcut.html
+SHA-256-Digest: TXO6y5bXtW3kYg1Na8R4nXlKkTcJpV3bVxwfvgVzUbA=
+
+Name: reference/misc/overview-pde.html
+SHA-256-Digest: ghSNA+Fk9ySaca3E9iQ67Mh4277T3K7GCoAWWO1lmbI=
+
+Name: guide/images/target_shared/location_add_directory.png
+SHA-256-Digest: +dHNcS+V3XlP2ESp2xa/sqo9beb+IGsN/RoGbWTgGD4=
+
+Name: guide/images/schema_editor/att_req_obj.svg
+SHA-256-Digest: IctGNuJnklER0hmOhEPluLVjvts6C2mcUubuN7X+a1o=
+
+Name: reference/api/org/eclipse/pde/core/plugin/package-summary.html
+SHA-256-Digest: JmvvgiPKs+uI5JEMKOVLOw+wKW8JrFK+qKLMbmkmnw4=
+
+Name: reference/api-tooling/ant-tasks/apiconsumeruse-reportconversion-an
+ t-task.htm
+SHA-256-Digest: 9sScNkul9PDbhnN7E+Y5VAK1C3UaZljLETng6YvaTCU=
+
+Name: guide/images/new_wizards/fragment_explorer.PNG
+SHA-256-Digest: 1y9b3ERYH8cNGWCClp7i+wsU64m30t1McsCX2DpqH3E=
+
+Name: guide/tools/pde_actions/externalize_strings.htm
+SHA-256-Digest: pR1PxSSs2FgpuHk9IZPr2/yd2vGddx9NSzUdFj8n18Y=
+
+Name: reference/api/index-files/index-4.html
+SHA-256-Digest: cOjvEaPB+AW/OQsN9I9IpHGEBHypXvpy66F2S9k/ITQ=
+
+Name: topics_WhatsNew.xml
+SHA-256-Digest: k/JP6VHg/W6pGzgveiAeJp0fs/B2M2PFMLW1IEDyHBw=
+
+Name: guide/images/launchers/launcher_eclipse_prototype.png
+SHA-256-Digest: DUX4m7ZdC8I5pQz22AQ99tUHv+So5BP2NSnvMxoxPTQ=
+
+Name: guide/images/feature_editor/features_included.png
+SHA-256-Digest: QokxlEu3nCk06lpAY95FBymXkWqCfWMrf3TY6zMdJco=
+
+Name: guide/images/schema_editor/editor_header.png
+SHA-256-Digest: DwtHEVD4qnfGW1e388cu8VWszD680qXs2e+kyCFYSow=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/OptionTemplat
+ eSection.html
+SHA-256-Digest: PQgJTpTqCXROefJwGJwjGdqwkfXhRA2IUGD+ClTGUaw=
+
+Name: reference/api-tooling/ant-tasks/filegeneration-ant-task.htm
+SHA-256-Digest: F3YZ1YB4yHf7Fj6UMkV6EMmeLMcWOLqVSQ+DoilYgBo=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IExtensions.ht
+ ml
+SHA-256-Digest: XPnySaNUSAcUZtMe3Lp1F+A/ZvIcEqc2Qhd++hsE6PE=
+
+Name: tasks/pde_p2_featurebuilds.htm
+SHA-256-Digest: A32hU9BOY3GgVS/gJyeuo27kWxP3bIdQYBBdOFWYXVg=
+
+Name: guide/images/simple_cs_editor/cheatsheet_simple_obj.svg
+SHA-256-Digest: 13TR4S0LM/IAT1HQLYonTJgAakNI0s2ykZTW73xOwUQ=
+
+Name: tasks/api_tooling_compare_to_baseline.htm
+SHA-256-Digest: BUVhR91hRN2xpraeQhb9if+RGUc0oskzZeBB07GtHNA=
+
+Name: reference/api-tooling/ant-tasks/apiusescan-problems-reportconversi
+ on-ant-task.htm
+SHA-256-Digest: 999y19mG/kX8epnhC7bSgBMzMfq/W5d3MLZk3k1V5Jk=
+
+Name: reference/api-tooling/images/sincetag-dialog-qf.png
+SHA-256-Digest: Ol7qVTDmxUEjQbsVaTfCCk8gyCcGD/1FPRKHCompNio=
+
+Name: guide/tools/editors/simple_cs_editor/section_command-details.htm
+SHA-256-Digest: utUtzsKXP2TeOeisPCaQc6W/kUnDjaQ5cX0RDVy4CGI=
+
+Name: tasks/pde_feature_generating_ant.htm
+SHA-256-Digest: nGSn2goyHCYZAW6ZaDv8BGS7C6Z1NTeDduVYDidhbfs=
+
+Name: guide/tools/target_shared/move_target_wizard.htm
+SHA-256-Digest: fuBk4yNR+yK+ibse4JFQsmmLC8QHKmXotZPf8jeBEAc=
+
+Name: reference/api/org/eclipse/pde/ui/templates/package-tree.html
+SHA-256-Digest: C8IXFpFi2PIk+WiyxF+4bpXtlBp2wvQwZ8+hxd6pc8I=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/PDESourcePathPro
+ vider.html
+SHA-256-Digest: LVbXIREaQoGQlYvDTxbmps3C7S3dzlhQcKY9e2UTZ84=
+
+Name: reference/api-tooling/images/sincetag-editor-qf.png
+SHA-256-Digest: 8qWIu4BIL+EI4GDwVkzhMrQ6gELijMtB3UkfSwC9Z7o=
+
+Name: guide/images/schema_editor/schema_identifier.png
+SHA-256-Digest: G1H08nupLhEaFrzBMtdVDtOMofAVzGtiNZ72L8qLKfQ=
+
+Name: reference/api/org/eclipse/pde/ui/templates/ITemplateSection.html
+SHA-256-Digest: 3TOr/0SOwzDkVXZ9S5El1rmGeFCkPq0BbBL60gfa6NI=
+
+Name: guide/images/import_wizards/import_from_all.PNG
+SHA-256-Digest: BuIapexblIGjHACPhkOyqO+pEJ/6LvuOGwh5TNr/Gsc=
+
+Name: tasks/api_tooling_create_filters.htm
+SHA-256-Digest: QiRSxUvQ5BFpLzcIxG1B0qJv3gtulQNucTxVXxGy/ig=
+
+Name: tasks/pde_custom_callbacks.htm
+SHA-256-Digest: dj3LyUcvznA1ON0olGZ3ITaFUuDjlLK06D1p7huobak=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/AbstractNewPl
+ uginTemplateWizard.html
+SHA-256-Digest: iptCm+7jwkcBqrVlrLYzEQb8O8+TEhGxcHkOA7zNLYw=
+
+Name: guide/images/composite_cs_editor/dialog_cheat-sheet-selection.png
+SHA-256-Digest: twZiGm8Qh2PaxbgjUJBlC245E/m3vhKSokqpZT06Tjw=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/ITargetLocatio
+ nFactory.html
+SHA-256-Digest: wkqIDf5c8gNCn865NpOekVVBoFuHsD9NKjVMuk1MFG0=
+
+Name: reference/api-tooling/images/use-ui.png
+SHA-256-Digest: hGbAVMsBtlvP2YOmND3JdWQQUPeVOktcLG16FLhYYJ0=
+
+Name: guide/images/launchers/launcher_eclipse_environment.png
+SHA-256-Digest: jE53sBWjCl2M+AFk+HQ1za7eB1asGrHwZhvDuXpA/yc=
+
+Name: guide/images/simple_cs_editor/section_step_master_2.png
+SHA-256-Digest: 65H1vTBIE1MuZrTRMzh+Idv5ueUdifTamuWmzXW/VqI=
+
+Name: guide/tools/editors/feature_editor/feature_editor.htm
+SHA-256-Digest: 7YbRPtXNsZxuFG63R4JaswGu6dC00AKAqCIXWkOp/9g=
+
+Name: reference/api/org/eclipse/pde/core/project/package-summary.html
+SHA-256-Digest: +apG+68NppatETCT0+s2TjINIFZIzJGoarLurT3zC/w=
+
+Name: reference/api/org/eclipse/pde/core/IModel.html
+SHA-256-Digest: dLY6skmR5ZJM+v7CXpKH+DzMdFGvaCqpE6Nie81u0bE=
+
+Name: reference/api/org/eclipse/pde/core/IModelProviderListener.html
+SHA-256-Digest: t4doKtDQ2ag3yhxF1XfzxkjxD1AAw3MLqmqm1ISpRNA=
+
+Name: tasks/pde_feature_build.htm
+SHA-256-Digest: 9vWvDeVo/K7f+yoS4EZlEOJWm6wz8DKuTdtCG7do0l4=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/EclipseLaunchS
+ hortcut.html
+SHA-256-Digest: HE6oE749OnRsx2fYlifQTKbKq4ZfwHnqhM2i+kKdq/0=
+
+Name: reference/extension-points/org_eclipse_pde_ui_pluginContent.html
+SHA-256-Digest: cH8iJcToIVH0y/L5X+oCcKUHM6H+pH0rsshirhsCN/s=
+
+Name: reference/api/org/eclipse/pde/core/project/package-tree.html
+SHA-256-Digest: DnsBOxQFaXHqLUAZaclSuSEQq4R4sVfRdkAb4tGax+I=
+
+Name: reference/api/org/eclipse/pde/core/target/LoadTargetDefinitionJob.
+ html
+SHA-256-Digest: ofvfbo41dPPjPA+43QHa2nvProoBVtQhC+3WoECeCEQ=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_unlink.png
+SHA-256-Digest: CGDa5J20keTOh7PT3r5ebWxW+PkerF4AYdRU0/6ArZ0=
+
+Name: guide/tools/project_wizards/plugin_from_archives.htm
+SHA-256-Digest: aTrh7760MziWk7y1sRl93zxcEv3qUO3MlIl4jMQEnJo=
+
+Name: reference/api/org/eclipse/pde/core/project/IPackageImportDescripti
+ on.html
+SHA-256-Digest: WosI06v8T8NfSVMe6fuFzxQTB3zZYEYSIHmqIefkk78=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/AbstractLaunchShortcut.h
+ tml
+SHA-256-Digest: pIpQ7QQNAxEtAXaSuDRUzOwyYLSRMQ9YnX26Vezyhuc=
+
+Name: reference/api-tooling/ant-tasks/apimigration-reportconversion-ant-
+ task.htm
+SHA-256-Digest: mR9ogdhiYgGr2eicnNcldbJYgybOqoltbFCXIILeOlM=
+
+Name: reference/api-tooling/images/api_options_compatibility.png
+SHA-256-Digest: y//e5kH86zIIZhVX/S/6xiqf9pD4QELWW4etoIF7PN0=
+
+Name: guide/tools/launchers/configuration.htm
+SHA-256-Digest: q3eH3ZegD1AjnKMYUAnxXEz0w/MQaNbvZWZtISkbKF8=
+
+Name: guide/tools/preference_pages/plug_in_development.htm
+SHA-256-Digest: vG61eqor0Z0l8Kp60WVnRh18n54Zc17zBYnHK4lI9sY=
+
+Name: reference/api/org/eclipse/pde/core/build/IBuildEntry.html
+SHA-256-Digest: ZaCIYeE3fYgnYnmwNN8VTa5sJU8/fTb0SO4IYr8iP28=
+
+Name: guide/tools/editors/manifest_editor/overview.htm
+SHA-256-Digest: YeKrXoPnmpAgw67iPX2x5iX4FoHEJ8I1nDoyvT0KZi4=
+
+Name: reference/api/org/eclipse/pde/ui/templates/OptionTemplateSection.h
+ tml
+SHA-256-Digest: Lf1i1sS/4gzxlouOELKl6fuISAD9uiesIw41ExmVxHc=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IExtensionsModelFactory.
+ html
+SHA-256-Digest: VLZJxDlfU3LDj+8VCuiBqnZEas2+RJj3FDH/MYB0gqM=
+
+Name: guide/images/tasks/shared-license.png
+SHA-256-Digest: BfcfYkVYXqtd+25S4OAuJVb49ff6w04y2eTFXNXkoD4=
+
+Name: reference/api/org/eclipse/pde/core/plugin/package-tree.html
+SHA-256-Digest: kpddH5ts5NI/OhPvSbQvdJbwWhFnV6fnsyU/BsKDqeU=
+
+Name: guide/images/export_wizards/target.png
+SHA-256-Digest: 83p0/p/LjSL2yryi0cnBgqEP4zCPhRrg4QPcEc15oB0=
+
+Name: guide/images/target_shared/edit_target_content_tab.png
+SHA-256-Digest: dYo5uOgeLedCpwLB25vGw7Y8xsMdcC3iXkCHZ/uID3E=
+
+Name: guide/images/preferences/outline.png
+SHA-256-Digest: wAUcZzzqraKG/SZe/pYyvlvCxq08CpBc+EHJgu99fZ8=
+
+Name: guide/images/pde_actions/update_classpath.png
+SHA-256-Digest: bCTbTMdYflqYDcaZozMBTBIattnpTrwd1PSA7fUDLQ0=
+
+Name: guide/images/schema_editor/section_compositor-details.png
+SHA-256-Digest: f3mAKIWYbTHdecBUf+/luQ8zv8o+TQy9QytgaZif9QM=
+
+Name: reference/api/org/eclipse/pde/core/plugin/ISharedPluginModel.html
+SHA-256-Digest: mU5Fdxd1G1RplTuPYKt7Ss2iqNZgrPPDKBsy1Z4f8f4=
+
+Name: reference/api/org/eclipse/pde/ui/templates/ChoiceOption.html
+SHA-256-Digest: eRJKU2DyJx/mR/4Ih5MZ6RT+qYA3Eta0R/QOelauK4o=
+
+Name: tasks/pde_individual_source.htm
+SHA-256-Digest: 2YM01MaSqG9GA5y1w8qJqSVpK+wATNlkrXBR8zlIoVo=
+
+Name: tips/images/workspace-plugins-override-target.png
+SHA-256-Digest: 0baTKV6FS1JRTOk+0SkhURbzNjGqnpV/Wjig1PhrFW4=
+
+Name: reference/api/member-search-index.js
+SHA-256-Digest: vLKvT6cQP8Ane/nSA6SGU2xWaSRLecMaPptC6RTnp+M=
+
+Name: guide/images/toc_editor/toc_link_obj.svg
+SHA-256-Digest: pwY5OcNp+Pp3qBUOQu+hwUnbw/CoB6wn/TKm+QODyT0=
+
+Name: guide/images/new_wizards/plugin_explorer.PNG
+SHA-256-Digest: ng065k9RZZh0S9jDn6Nz4kaSQS4y9pQmPMdRdRrujzI=
+
+Name: reference/api/element-list
+SHA-256-Digest: GbG2kQbwhqC3rSazWcZr0qvFUHF8CnBSzBD9ashx0ww=
+
+Name: guide/tools/views/plugin_registry.htm
+SHA-256-Digest: 5s/a+wfJHFv3d4Xo31Pv4Q3m/9JzFqCY38wqdU2A7to=
+
+Name: guide/images/product_editor/launcher_arguments.png
+SHA-256-Digest: JgZ+M9rFpH6gaCyNaKJlM0yugqGTBTt97vsTJVehiYs=
+
+Name: reference/api-tooling/images/remove-filter-editor-qf.png
+SHA-256-Digest: zFvNOAEJutiiIT0rTgzuK4ib2oo/ZIghBd66miBBGRM=
+
+Name: reference/api/org/eclipse/pde/ui/target/package-use.html
+SHA-256-Digest: JsEnVOava0nzYSfSz8gWIriLVcVzW+LwkT/2CwvCxHQ=
+
+Name: reference/api-tooling/images/version-qf.png
+SHA-256-Digest: +wG/AK06OquELp4rB+TN0RRMUilqVRmJDeFjI8mNMi8=
+
+Name: reference/api-tooling/preferences/ref-usescans.htm
+SHA-256-Digest: tv6mtaVFXDHRTiFj7Kq/W+lEWVYGyhbOrdAIk4GKAzw=
+
+Name: reference/extension-points/org_eclipse_pde_core_dynamicSource.html
+SHA-256-Digest: KNCueItEvOC7QmwClnhTVvDqOF6lKhpdvz5zYNhbeLg=
+
+Name: guide/images/export_wizards/destination.png
+SHA-256-Digest: Zu5XTufHx29u9p1CXv2SlLSGJi13ZWUgu7zEj2qrmRM=
+
+Name: guide/images/toc_editor/toc_obj.svg
+SHA-256-Digest: YOnHSitGBtXgZnB4bKWPOzlokxN0aAp7kaC5uT7zz4g=
+
+Name: guide/tools/editors/target_editor/content_page.htm
+SHA-256-Digest: 38Kqx3Vg+4cL3mXvgKgKSH7dqTajI3VPoXr7OhL3hck=
+
+Name: reference/api-tooling/wizards/ref-api-setup-wizard.htm
+SHA-256-Digest: 5VmzETe24J4q4MgD+Fjc7YfARutZ/4JIDpor3Om5JqI=
+
+Name: guide/images/category_editor/manage_categories.png
+SHA-256-Digest: EKu8CunBj/gyJgU1RYVlKuGKRUVv4v9iKTsqTVtvuzY=
+
+Name: reference/api-tooling/ant-tasks/deprecation-ant-task.htm
+SHA-256-Digest: gRsrqdgK4SFn9P0TzWZqv77InIlGWMf2XpKVUaS+oTs=
+
+Name: reference/api/tag-search-index.js
+SHA-256-Digest: yLm/sc+wdIES2gfxdNO2Mi+YPaBKuoED5h/b7ybGw04=
+
+Name: reference/api-tooling/images/ok.gif
+SHA-256-Digest: AGvmp/fVxl1uyWpQYnh9NvTc8jA8EKV0v+eQdqMFxDs=
+
+Name: guide/images/toc_editor/toc_topic_obj.svg
+SHA-256-Digest: kIWiM90wAwvUqAslKHOFMGKQJ4dniwWhpiie/IQl8IM=
+
+Name: reference/api/org/eclipse/pde/core/build/class-use/IBuildModel.htm
+ l
+SHA-256-Digest: rCFrrfkk56VSQLdptgDueeO/Uslcgs91bDi9ju3NfQg=
+
+Name: reference/api/index-files/index-17.html
+SHA-256-Digest: l+CDxLhHlOdV02MiD1KLwQjbz+odCGvVjNIhBOv/HoI=
+
+Name: reference/api-tooling/api_evolution.htm
+SHA-256-Digest: 18vRLAm9QB/hQfMx7ZlVF7OnFlkkyg3i9uLGuvfLO+8=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/class-use/NoRe
+ ference.html
+SHA-256-Digest: +021A+I1ScKRxLdIE1/fXdAxd03cz4f9HKAroZ/Hvrc=
+
+Name: reference/api-tooling/images/baseline-pref-page.png
+SHA-256-Digest: 7NbmndrZLF8Med2QgpaAQjbIU1mg/DzJ9le7gdwyqyc=
+
+Name: guide/images/export_wizards/webstart_features.png
+SHA-256-Digest: zMVpPxi63c16vbRj+Ftab26bVsLC2aTbAQOzjztuwZo=
+
+Name: tasks/api_tooling_baseline.htm
+SHA-256-Digest: xCt/oUcY/n7CK/Oq/wygUg1oVpNZEjcF++m583yNcfk=
+
+Name: guide/images/target_shared/location_preview.png
+SHA-256-Digest: Pxb2X7VECfMoG30J6D+x/SJkhM1kPshBpw3qrjklq+I=
+
+Name: guide/tools/editors/product_editor/configuration.htm
+SHA-256-Digest: MLV6BCQri87XprctwPwHimDqc/6kD47qPUjFuOpsUiw=
+
+Name: guide/images/preferences/target_locations_group.png
+SHA-256-Digest: FQB8/N5RZ4I+2Z97jf1vJ8VvrSj0htgQkchJ8O9r2Ig=
+
+Name: guide/tools/editors/product_editor/updates.htm
+SHA-256-Digest: 7sIzI0jhUdCPmDsuenpkHKC+uoIhuTaXXfaYXLHEml0=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginModelBase.html
+SHA-256-Digest: /XAR49npiJTaydMlcHIXK648AYwobB6xJ5FQ2qjv4U4=
+
+Name: guide/images/plugin_editor/extension_points.png
+SHA-256-Digest: DMTtWBmndQAo5Gy/ToZFDIeN9vQa4HvXbdn3ET2vH8Y=
+
+Name: guide/images/feature_editor/dependencies_properties.png
+SHA-256-Digest: X/p3ixt5quwE2VTR+0ay6UCjrVwG2I5Bb2A1x2aa8dE=
+
+Name: reference/api-tooling/images/remove-filter-dialog-qf.png
+SHA-256-Digest: weo/wKU6DcnipZqATKOQo5q51Z8BfIy6xrWF7NBB+SA=
+
+Name: guide/tools/editors/target_editor/source_page.htm
+SHA-256-Digest: Iz1ndj1AbO/q/H59lMBDwzopeMqDfn7d3e0j1O3XlIo=
+
+Name: guide/images/product_editor/configuration_properties.png
+SHA-256-Digest: 4rf0sgOgbiQNfZd5f6MUr1M6BqVb9zyltkDDsiHfbK8=
+
+Name: reference/api/org/eclipse/pde/core/project/IBundleClasspathEntry.h
+ tml
+SHA-256-Digest: qxRtt6K/Exdf3zgLel+lLwGXPa6jc8gB6fmjogbjks4=
+
+Name: guide/images/tasks/feature-jar.png
+SHA-256-Digest: u+8IAVrp2zShO3Aygi86l9+kO/brzRkbjJBAchaTcvc=
+
+Name: reference/api/org/eclipse/pde/build/IFetchFactory.html
+SHA-256-Digest: iPlSLYnagCADtkBdTamZ3QTre37yWmTt6tvLukO20pI=
+
+Name: reference/api/org/eclipse/pde/core/IModelProviderEvent.html
+SHA-256-Digest: 1AuBs/OJyilNNtHRjldCUA4Hyn7hgpQ1XVAS+bYQWAw=
+
+Name: guide/images/site_editor/map_environment.png
+SHA-256-Digest: T+HqMPyHlT+Ng7H9wULlYEXkX/YLGyEbgcEpCqAHFe4=
+
+Name: reference/api/index-files/index-10.html
+SHA-256-Digest: hFdQZqHC/Uk5bDWcy66BsfVddP+viRJHOOsifdY8SYM=
+
+Name: guide/images/product_editor/configuration_startlevels.png
+SHA-256-Digest: Z6QZ2m4fgVuhBxbbGYJvt9/oL0L1l26cxqEJoX+kLOk=
+
+Name: guide/images/simple_cs_editor/section_step_master_1.png
+SHA-256-Digest: ELEN1Boieton8L8TubcL4cf+GZCyAaJrmWpz6hHmdbM=
+
+Name: guide/tools/target_shared/location_edit_target_reference_wizard.ht
+ m
+SHA-256-Digest: xb4xrpCTaiK3n08fe+f+9UlY2I5RVLDaTOu1RPZXZi0=
+
+Name: reference/api/org/eclipse/pde/core/target/package-summary.html
+SHA-256-Digest: 8HNLlsbsJjR8hRGyvqMeFuQjmE7GjGkC1MF9xZ6tQ9U=
+
+Name: guide/images/product_editor/updates_repositories.png
+SHA-256-Digest: gX14yvt929k87A+MCLQ4qsFsJM0AYS3FgC4Fopu7PAU=
+
+Name: guide/images/launchers/launcher_eclipse_common.png
+SHA-256-Digest: /7/8j7gPg5Cf6gw+0EtqR8PAZ4F7lubIZN4Y99+MGh4=
+
+Name: guide/images/preferences/compilers_plugins.png
+SHA-256-Digest: U2QvtROtmyHKzrz6t+RzUyBohmRuIKfwJI1J1Gb2T5s=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/ITemplateSect
+ ion.html
+SHA-256-Digest: TfyHh48HKPXcsaMAjiD+Pdy7Hso4EDJJHMey3DrOkxY=
+
+Name: guide/tools/editors/product_editor/branding.htm
+SHA-256-Digest: Axha27qOT8s00V67pUtWe/HiEIhKybCew8prkcviG34=
+
+Name: guide/images/target_shared/import_arguments_dialog.png
+SHA-256-Digest: jOwQX9Z4RdKRBy8Zgw1xgku0biw6RSj3eTgIvg78l2o=
+
+Name: reference/api/overview-tree.html
+SHA-256-Digest: y364X0LhPoi56TqpMJsiJUVJ4nalgQ9EGbaciEgNhxc=
+
+Name: guide/images/feature_editor/plugins.png
+SHA-256-Digest: Dwb/fKMxTETcpdwUNh5avMx8IOtfqyVnF1Xl+Fiv8PM=
+
+Name: reference/api-tooling/images/api_options_version.png
+SHA-256-Digest: lnPQ2hH64xBgRl1/8SuDOPRXBRNSCxzYDYQk5fzuTP0=
+
+Name: guide/tools/editors/simple_cs_editor/editor.htm
+SHA-256-Digest: YiAKHkV5+JUmcJDppbXFlh+AFQyBqHq+gAzCNAlQv1w=
+
+Name: guide/tools/file_wizards/new_category.htm
+SHA-256-Digest: DibPp/4s5Jtf+a1BbUzrUc3gF6EyLAr0tf58GM92NpQ=
+
+Name: reference/api/org/eclipse/pde/ui/templates/StringOption.html
+SHA-256-Digest: 6liqMN2ZLT7JmShQoZ/4l2SImfKikQgOpxgsxzlMoJQ=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginReferen
+ ce.html
+SHA-256-Digest: +84LnTKNqWq7+2RQI/PyPJJguR7KduLOWKaSMVJ4NwQ=
+
+Name: reference/api/index-files/index-13.html
+SHA-256-Digest: Sd58R7d99lmLeQC0Au4YBBMRrANA4UXK1zjJ5MOCtI8=
+
+Name: guide/images/feature_editor/information_license.png
+SHA-256-Digest: IOkaIalU+Mg/ROYv5hon5DUSXvza+LsG9geH2591vuY=
+
+Name: guide/images/preferences/compilers_usage2.png
+SHA-256-Digest: Csv0Yfjgpn5q4CD/AWq56BEMAOho/ZUy0wPnfr9JZ20=
+
+Name: guide/images/target_shared/location_add_features.png
+SHA-256-Digest: 5XXbhyB/+i79TIl30ppIH8bv0dYPHMJvvn2ZSx2D0zc=
+
+Name: reference/extension-points/org_eclipse_pde_ui_launchShortcuts.html
+SHA-256-Digest: iamHyDmRXYYtum+JfhGTLIOeeKlJiAhH7uczg1Dr45g=
+
+Name: reference/api/org/eclipse/pde/build/class-use/IFetchFactory.html
+SHA-256-Digest: NOGGQnGHRyj82vgsXkydihjzJ5Eq7ypptLFNYyahn+w=
+
+Name: guide/images/plugin_editor/extensions_details.png
+SHA-256-Digest: scahhVcNJlE916tz+tpv6Yvty1HIuq9+jeZdMWG4J14=
+
+Name: guide/tools/editors/simple_cs_editor/section_sub-step.htm
+SHA-256-Digest: G3I+B0O1SCgC5Ic/kdmt3AQjEf89fRkQDctZszZ6WIk=
+
+Name: guide/images/tasks/import-as-repo.png
+SHA-256-Digest: 8AXPySClYvFMhbkd3Jc9h8crex9rvK/4+805Jrf1rD8=
+
+Name: guide/tools/project_wizards/fragment_content.htm
+SHA-256-Digest: 4W2Wx+oRUOhVqDPlzFNwou3kEZ9fMMxRYryL1JQxs68=
+
+Name: reference/api/org/eclipse/pde/core/IIdentifiable.html
+SHA-256-Digest: ouaf4lErnn/0j5fBrMASXYdLTZSEVQc82eMbTlIPTts=
+
+Name: guide/tools/editors/toc_editor/page_toc.htm
+SHA-256-Digest: P0BPXKcObFWb2qUDEgnYa8D9v+wpFfGG3Dj2Yua7NF0=
+
+Name: guide/tools/editors/simple_cs_editor/page_cheat-sheet.htm
+SHA-256-Digest: 0+EF1LqqsGgi4K8k4KV96wkYONWP21jtvUHFIS19Hzc=
+
+Name: reference/api/org/eclipse/pde/core/target/ITargetLocationFactory.h
+ tml
+SHA-256-Digest: fr+ktspuGFvB7gv9RhbpifGoJ2soUUfZGPZDegB6P4g=
+
+Name: guide/images/preferences/compilers_general2.png
+SHA-256-Digest: qyNpEMLbMsmXreALlvTp9XYX6D2Ze61uMejI4pnfRGI=
+
+Name: concepts/feature.htm
+SHA-256-Digest: zAk6kKzqX/LloD57IFlckfjuoRDT3cKl5rc70BU+lP0=
+
+Name: reference/api/org/eclipse/pde/core/build/class-use/IBuildModelFact
+ ory.html
+SHA-256-Digest: TnevFTP3XPP9t9H1t8vG4/ZYGb/hx025srMqEBgDByA=
+
+Name: guide/images/simple_cs_editor/cheatsheet_item_obj.svg
+SHA-256-Digest: 1cMTZBbjT86AeFUO2TGq+BuA2nhRcDlcPJ7pfiuPoao=
+
+Name: guide/images/views/plugin_registry.png
+SHA-256-Digest: xSNVAtPDyFhsQKg987JDNw4oV8P30wN0nR0O1CE2QBk=
+
+Name: guide/tools/export_wizards/export_wizards.htm
+SHA-256-Digest: NWv0EKSxhDqNjNJG51j3y6v5lEazJeUpV22XyVKSSYs=
+
+Name: reference/api-tooling/ant-tasks/analysis-ant-task.htm
+SHA-256-Digest: NK2wXjEoeUc7YgckXejjR6DZrCkwdWjXDH/AsPRGuTU=
+
+Name: guide/images/ctx_help_editor/help_context_topic_details.png
+SHA-256-Digest: YFfI740nEgYBec7+O99cPdGXIu7hPFbrZbUu/vMaXao=
+
+Name: guide/tools/editors/target_editor/environment_page.htm
+SHA-256-Digest: M0IvUGR/IU6gefalFdJiVktaALhp2f+rJemSkH5LPyk=
+
+Name: guide/images/new_wizards/fragment2.png
+SHA-256-Digest: EkdeB45jUEt+jVFjnd5KPE17Kt1K9lrcD9J6iZ2hEDM=
+
+Name: reference/api/org/eclipse/pde/core/package-summary.html
+SHA-256-Digest: jVLaDMcgKSBM4iSMcNsn+L3RKDmAqJmMXK8VABvK1Zc=
+
+Name: guide/images/preferences/compilers_references.png
+SHA-256-Digest: tQnrHU6k3et57Pfvml6Uele0yzUXA0adv0bjHMIINls=
+
+Name: reference/api-tooling/images/use-ui-patterns.png
+SHA-256-Digest: 9ZHvcLQmkWWXh8ZRfpEK1Kf+lk7/VAskF32kE6khM1k=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginModelBa
+ se.html
+SHA-256-Digest: 6nlL/UOVotW6gS2JfUdjJG5BJVOuTDmEuyUBTUnnyVw=
+
+Name: reference/api/search.html
+SHA-256-Digest: CnSSv6nuZE8qZiG3V7u7ytxm75zIB4HO/HOLvyn3gZY=
+
+Name: guide/images/product_editor/branding_welcome.png
+SHA-256-Digest: q/GIbeLjMnj/0+ecb+XClxpbsL2tzPhJZYjmGHXfOYs=
+
+Name: reference/api-tooling/actions/ref-compare-action.htm
+SHA-256-Digest: NKIHhk2+kMzy8d7JwiuFAeBQ/si5gHH2Ve5OjclJbS8=
+
+Name: guide/images/target_shared/edit_target_environment_tab.png
+SHA-256-Digest: 3rGxWdoqdGI26xDC/Y7GKGGzg1DMYx4Sl20KULkHAc8=
+
+Name: reference/api-tooling/images/filter-qf.png
+SHA-256-Digest: xwFvmh2nPGoAeKmV/QTQbMTV+kV1yR+dVjVcOqf3K9o=
+
+Name: guide/images/new_wizards/schema.PNG
+SHA-256-Digest: LYDOFgRF1BjLEiwZofA+/Z8hDOB5AF9XqplszqIH8aI=
+
+Name: guide/images/launchers/launcher_eclipse_main.png
+SHA-256-Digest: 6hDVgCliBX4UAD10Dg1jAlo4j7Ipq06vBsIB496hHVk=
+
+Name: reference/api/org/eclipse/pde/ui/IFieldData.html
+SHA-256-Digest: u5M7SV8Kerw1kIWIrf/Isn6eozkIzAT3B97d1L0ECD0=
+
+Name: tasks/pde_compilation_order.htm
+SHA-256-Digest: I5J/8NOXUaPkwtFvAvMrtGI/u3s74mj3YYUooQvwZSQ=
+
+Name: guide/tools/launchers/junit_test.htm
+SHA-256-Digest: kfIvyeVQdce5oYRjD19j8KyZu9+4kfMGdaTMEhRl8F4=
+
+Name: tips/images/layout-spy.png
+SHA-256-Digest: DLxjpiNWevZXeUd0e2+ExOR70Ukp8sUPtGmem3BbUFo=
+
+Name: reference/api-tooling/images/api_options_usescans.png
+SHA-256-Digest: mrCZu9+Wmn1jQiU0m3XZ1Cf4IH602uFSSf4zddOfOcA=
+
+Name: reference/api/org/eclipse/pde/core/target/TargetFeature.html
+SHA-256-Digest: +bwpgvYHVt6KCNkAWcWT2L6rsoYAgLEwS5oUaOVxQUc=
+
+Name: guide/images/plugin_editor/runtime_exported.png
+SHA-256-Digest: GqhxOmxOJIvPDX9JrNLUOU6n7mna/LFkQdCm3HsQvL8=
+
+Name: reference/api-tooling/images/api-setup-wizard.png
+SHA-256-Digest: PSdjafFd65X+O2GIdoQjHpWP7mwGTSBZJ55iQlwODM0=
+
+Name: guide/tools/editors/simple_cs_editor/dialog_command-composer.htm
+SHA-256-Digest: WsSgk5QRa8b0LGzhhgjBJ1WCP0BV7+CGrMFshBpVKKY=
+
+Name: guide/images/schema_editor/choice_sc_obj.svg
+SHA-256-Digest: j3Wa0xPUCTDtQXDR6eeEg3rKh7qHl+2jSsiaGbG+yG8=
+
+Name: reference/api-tooling/quickfixes/ref-api-remove-api-filter-qf.htm
+SHA-256-Digest: JZgCf8DEIVT2gpobb3kuxJ0KMhHc7LVBpcT/9zG70gA=
+
+Name: reference/api/legal/ASSEMBLY_EXCEPTION
+SHA-256-Digest: gQGnLnslYb7OJffemPcba448GH6BbhlONijvJOmTVN4=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/NewPluginTemp
+ lateWizard.html
+SHA-256-Digest: RHFP+AKMPyt4HFMQocTBoSNVzvdvyg7b2rWVWQCjuE4=
+
+Name: reference/api/org/eclipse/pde/core/target/ITargetHandle.html
+SHA-256-Digest: mnoN55fMkwBf1nmDfJkecGsBQFUj96SGCGVpSeMAORw=
+
+Name: reference/api-tooling/images/api-compare-wizard.png
+SHA-256-Digest: XwQ5nXWnxAd9M209/mtIOHFdEV21eePAmVqAD2gHmQA=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IExtensions.html
+SHA-256-Digest: ZiYocxvli5SmZZuizjGGC1qh52DHBZ0RUu0u2tuwnHA=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginObject.
+ html
+SHA-256-Digest: VLs4kFARgvaUkTRIuY5F0TrmAvxvgJ67JKuYeMoji+4=
+
+Name: reference/api/resources/glass.png
+SHA-256-Digest: 1Jc61v0bGhHx5bbGQDGvKEpdd5vbu0QfSW8xk7ZyzSM=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/OSGiLauncherTa
+ bGroup.html
+SHA-256-Digest: KXMLB3EKpN9nY7FE7dAaZO+YlzdH+y3pqcj8drfC+M8=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IBaseModel.html
+SHA-256-Digest: rAhkaA+v6h1hXBM5zVdfd7du4hSABuQUp9WZvFI+f8U=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_configuration.pn
+ g
+SHA-256-Digest: a8egUjGgiDeijxl/fW6Dr0zyB9YSUuvlV1TTi8KXTDg=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginBase.html
+SHA-256-Digest: THyK45tzjcaz5m69fBG4IMzanORf/UfEhD3SLS/paFU=
+
+Name: reference/api-tooling/applications/analysis-application.htm
+SHA-256-Digest: KX9WMhc6gDkZlkOa5koheQLMgy6OBQjxgVxJuoDuVBQ=
+
+Name: guide/images/plugin_editor/new_extension_wizard_2.png
+SHA-256-Digest: b4vNkw4SDqo6s4wySIz9uvIWq+Jhxq6UHt6LJQtUKjw=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/JUnitWorkbenchLaunchShor
+ tcut.html
+SHA-256-Digest: 9VNqL3LYEu75e8NMIxdur8wCOVC+QSX6V3jZs440HGc=
+
+Name: guide/images/launchers/launcher_equinox_arguments.png
+SHA-256-Digest: 3pZWcndxZFzPxyxi9PxQkO9T6KOoWlRpWsOXvOTcGLo=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IBundleClasspathResol
+ ver.html
+SHA-256-Digest: GvgbqY0bKDsjlJW2MsOw5Whtbb5c6F312zQaRokvbGg=
+
+Name: guide/images/target_shared/edit_target_arguments_tab.png
+SHA-256-Digest: i1sYgpg6F015VkGTPx4uYU2L9iOqZ/e5U0i9HrhXd7E=
+
+Name: guide/images/simple_cs_editor/section_sub-step_master.png
+SHA-256-Digest: yDryBJiLljZ9tU+p/2Do7wm/Kbfvm7FO/ZxkHnngFmY=
+
+Name: reference/api/org/eclipse/pde/ui/IPluginContentWizard.html
+SHA-256-Digest: 6uR3ShztWF+ZfhVVPj5O54BUfzMGp0wPTsjJKAWlRIE=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/OSGiLaunchConfig
+ urationInitializer.html
+SHA-256-Digest: A1UkXmOoNPeStoFWCCKzSQbKVTXeQXSyCnQmR6j7H2g=
+
+Name: guide/images/plugin_editor/extensions_body.png
+SHA-256-Digest: n5Plvf2dzjjZP0CmUKrjLBC54jCnuTPcEzhhfJlPeRE=
+
+Name: guide/images/composite_cs_editor/section_task.png
+SHA-256-Digest: QMQ32sSnUMlUZeQewrzQhDeHGkH/Q5MyKHs9GsOhwbs=
+
+Name: guide/images/export_wizards/plugin_available.png
+SHA-256-Digest: IbODrsYeeQXyFpTuY4dI0jdOiwUEZStqD9vNEj6xUsc=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_buttons.png
+SHA-256-Digest: gZyx7egKAaV8W7NIoHyao+PC2/G4/gLVbfWQ4GECt+Y=
+
+Name: guide/images/new_wizards/fragment1.png
+SHA-256-Digest: TaQIAgU76flY/FnEXtSrIAH0rMyttgAhfPs6KggW7rc=
+
+Name: guide/images/site_editor/map_managing.png
+SHA-256-Digest: +OVSNfvdZyxtWWYW9BOs0F+JSlS3A4+Jb2fXLGuvJa4=
+
+Name: guide/tools/project_wizards/plugin_structure.htm
+SHA-256-Digest: JTUSoI9PGAsy1vLUy1AUL38jBtuEtZOn7xFzBauVO1c=
+
+Name: api_contexts.xml
+SHA-256-Digest: Ab7ORJyPadlgQX9wALdCQENYxQjSRW2C+7N6uGGA39M=
+
+Name: guide/images/schema_editor/seq_sc_obj.svg
+SHA-256-Digest: YZ0JQQkFNkYFrllliuTL+gDXMnyrAk3/Cj/7lvDlFsc=
+
+Name: reference/api/org/eclipse/pde/ui/templates/RadioChoiceOption.html
+SHA-256-Digest: 5AKaj0VO85tkyNTt+BP2+HKI0cROaK9IBLz29M70Oes=
+
+Name: guide/images/schema_editor/section_extension-point-elements_1.png
+SHA-256-Digest: xVpoEHOhyiDhL/ZIALB0nWv0upw2Tmvijex66MK0T7Q=
+
+Name: guide/images/views/plugin_dependencies_flat_callees.png
+SHA-256-Digest: RP3DghG0IlbHG1UDLVQhZtlY5WO9blUzpRGlQPGx2xQ=
+
+Name: guide/images/plugin_editor/public.svg
+SHA-256-Digest: yK/qGO6Hlx3LlaCgplO5TXRVy4lzsBOu/xiLd7ptczI=
+
+Name: guide/images/simple_cs_editor/wizard_register_selection.png
+SHA-256-Digest: a1lwLcQxT0BM2Z+lb8vy6yHo2HKEu6/LSbd2szXPTeA=
+
+Name: guide/tools/editors/manifest_editor/editor.htm
+SHA-256-Digest: ivQFU3eOWYIX2xQ2g1rc7VWAip2/wNlPXJNPDf2gZxw=
+
+Name: guide/tools/import_wizards/import_features.htm
+SHA-256-Digest: 6UyZcidwRNO4zwwDfdbWohJm3vow6KzPeiMeckJumpM=
+
+Name: guide/tools/import_wizards/import_wizards.htm
+SHA-256-Digest: XNc57y3R6ioz0X1aBbXot7REzyl7DZx5KVO3nO9G4LQ=
+
+Name: reference/api/org/eclipse/pde/ui/target/ITargetLocationHandler.htm
+ l
+SHA-256-Digest: SdBL2N+Jn6ZD6FIwzYUDgm4BvF9wWWfMtH3wkLSCXRg=
+
+Name: reference/api/org/eclipse/pde/core/project/class-use/IBundleClassp
+ athEntry.html
+SHA-256-Digest: JGo48T7gvUBn4sFd9mQVlKQMyxV3r2m2Vyq4StRU2vA=
+
+Name: guide/images/access_restrictions/forbidden.png
+SHA-256-Digest: wjpSftyVqFJhFvjlNe+IvsPNInpe5V/L039bbQ9BKk0=
+
+Name: reference/api-tooling/preferences/ref-baselines.htm
+SHA-256-Digest: yzbplUWOfoALV7oClva7syRrTcaPID1HD5oAADipSFQ=
+
+Name: guide/tools/target_shared/edit_target_locations_tab.htm
+SHA-256-Digest: iam5R8t5siKbnELGzECd203qsmEtD57YzVVTsU+zRgk=
+
+Name: guide/tools/editors/target_editor/target_editor.htm
+SHA-256-Digest: 249qPJElqoHr9JebqArx5vEuJ9C0cicbz8jw1gCoh3c=
+
+Name: topics_Tasks.xml
+SHA-256-Digest: nfcMBltA5LQ5hLeiIQpHfCBECd5JqSfavT/LhLvsIt8=
+
+Name: tasks/ui_import_from_cvs.htm
+SHA-256-Digest: 15kkr5WaeLe+iDNxC1DL4bX+SZQPKi/9FfKwJXRKS14=
+
+Name: reference/api/script-dir/jquery-ui.min.js
+SHA-256-Digest: +xffoUN702ZWcsOGGkqYLeTqssroLs+YOvElrZ8/MoI=
+
+Name: guide/tools/launchers/equinox_args.htm
+SHA-256-Digest: Ix1Ul/PA+T6rIagZnRx+4+cCESB26NX1+Ipg23N0c78=
+
+Name: guide/tools/editors/schema_editor/editor.htm
+SHA-256-Digest: gepcm2n4HkacDnSbWoV8PxGjtZAjx92gJ5HWMUx3SZg=
+
+Name: tasks/pde_version_qualifiers.htm
+SHA-256-Digest: hVM4Egp0Dy6CARSObfgMMjm19q74Yud7yiRctK3FK24=
+
+Name: guide/images/views/plugin_dependencies_state_status.png
+SHA-256-Digest: moqsaWlRs4ipMUAjq3TaimZBX3b+BW86b1KFjkRwYwo=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginModel.h
+ tml
+SHA-256-Digest: 6pEXYJdlJ5QTy8/oW3ynRXMu7WRj00UNqQ+NE+Mx7o4=
+
+Name: reference/api-tooling/wizards/ref-api-baseline-wizard.htm
+SHA-256-Digest: GT7zv8tBhqlFHGv39QRPm78wvc2E7AXerx/2Rei7zKU=
+
+Name: tips/images/include_target_1.png
+SHA-256-Digest: +PICThMIKBbhfbgqEAOZsYHHRLePgfdmeLnfMwwZzJM=
+
+Name: reference/api/org/eclipse/pde/core/target/ITargetLocation.html
+SHA-256-Digest: SHhvGer+8C3XpeEJcrrEgGYY0Du3Ant39k3SYlfCI6k=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/EquinoxLaunchCon
+ figuration.html
+SHA-256-Digest: ERIRwJzme06WgdcaeJEd4+b91FFv+aY6MH0/EaY/sqU=
+
+Name: guide/tools/editors/feature_editor/included_features.htm
+SHA-256-Digest: 6SX76TFKMIwbSz+g4H27V8Eh/OsgaTXBtoGOhNeussM=
+
+Name: guide/images/schema_editor/att_impl_obj.svg
+SHA-256-Digest: U08vD8cdI7Fip52icbAw4lXeBI49zI6xeHPgAHMYt0A=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/OSGiLaunchShortcut.html
+SHA-256-Digest: ZwIOk2PFD4C2dgYtBEySSWPtHov3v0t3CKtsgkdE7yg=
+
+Name: reference/api/org/eclipse/pde/core/IModelChangedEvent.html
+SHA-256-Digest: Rg6cLphMevneokcCnev08z2hwSOQ1ckDiAq0kgI9WbE=
+
+Name: reference/api/org/eclipse/pde/ui/IExtensionWizard.html
+SHA-256-Digest: 6RORZ2XMF/1JR4zvElwASk+rYAOXspDwNYL3mlS7fBA=
+
+Name: reference/api/org/eclipse/pde/ui/templates/package-use.html
+SHA-256-Digest: sBUq+yvqhcsJqvNZq2W8NAMTZDvSgaf8W80seAEOiJs=
+
+Name: guide/images/composite_cs_editor/section_content.png
+SHA-256-Digest: Iht740P0A4PwEYBKwSQWK0nEILbbSa8PlBzPI09RLNE=
+
+Name: reference/api/org/eclipse/pde/ui/IFragmentFieldData.html
+SHA-256-Digest: RXmTOqaN/jp1X9WyGBWKTUY3w/AP4UJQiK5o39+Qj78=
+
+Name: guide/images/import_wizards/feature_import.png
+SHA-256-Digest: n0GuQzvIxlrlcqPoH1CoqP9TUl2FdJQcDs+sb1BQbH0=
+
+Name: reference/api-tooling/images/api_options_analysis.png
+SHA-256-Digest: JeKB67hrMlrnuiUuotkz/tCdsWuYBAIZPLnGPzmsiSQ=
+
+Name: guide/images/composite_cs_editor/cheatsheet_taskgroup_obj.svg
+SHA-256-Digest: 1p9xTKg633j3gLCQqVt8zzjbCERbk7PDu9pVPf4QjCw=
+
+Name: guide/images/simple_cs_editor/section_introduction_view.png
+SHA-256-Digest: wnhUtFWXUsw5r+Stq4FuqX3QmbWcRl76p16DUf2tc84=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginExtensi
+ on.html
+SHA-256-Digest: Q0cApp+VuG//Y1Yp8FcNJKQBZp4WK1HhCwNpF/GjIqk=
+
+Name: guide/images/simple_cs_editor/dialog_composer_master.png
+SHA-256-Digest: p7nfxx8JFPhfKITOtQqoXc2nc39QS+rjIumk4vyC/Ko=
+
+Name: reference/api/org/eclipse/pde/ui/IBundleContentWizard.html
+SHA-256-Digest: zVA35mzE6Fho0sbDO7pWUGta9kjCdmrqE1NU/4K25YM=
+
+Name: guide/images/site_editor/archives_description.png
+SHA-256-Digest: ACddOCVPD+bwK4PaRV1kR6YQcH5uwo8d54+ktcjcndo=
+
+Name: guide/tools/launchers/prototype.htm
+SHA-256-Digest: SO25t7lloHYDRWfKYKc7HJFMkBGdyAwg2PcT7jfbg2A=
+
+Name: guide/images/target_shared/location_add_site.png
+SHA-256-Digest: frd0y45iIgKdIdUpI4cH57FVbxeWsMgMVAphI6mdTjk=
+
+Name: reference/api/index-files/index-12.html
+SHA-256-Digest: 4UCy/Ds0CNlq+eqLbmOxCtZTVOKTDlOYOt0UERxuf+s=
+
+Name: reference/api/org/eclipse/pde/core/ISourceObject.html
+SHA-256-Digest: u8nA7YmB2mK7sEj5qX15n+j9ODpsTFQg4hTus8n615o=
+
+Name: guide/images/export_wizards/cross_platform.PNG
+SHA-256-Digest: wBm/WPtJWqIXcGQ7GWx6RkZJ9dIOMklJqMiwXV43t2k=
+
+Name: guide/tools/editors/product_editor/contents.htm
+SHA-256-Digest: W827Q7G/CLpW5Bikqd3+QSEGQe5yeDBM62AWi3aEnQM=
+
+Name: reference/api/org/eclipse/pde/core/build/IBuildModelFactory.html
+SHA-256-Digest: Ogn+fpUwvbIjUfpX3QN+FCsuMHFr4avaKbPeCyFGBzw=
+
+Name: reference/api/org/eclipse/pde/core/class-use/ISourceObject.html
+SHA-256-Digest: IGrungZ898MMWxOB1P2671oZBXtWSuqaHZcD/nhuV1o=
+
+Name: guide/tools/editors/manifest_editor/runtime.htm
+SHA-256-Digest: ZaiQt3B3SkfxukumuT0BotcEqwrU9Qg8cKW7sLTg6kU=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/NoInstantiate.
+ html
+SHA-256-Digest: rXecqtEnHDD9pHKN8DGbFhyqdEoYPDfTOWR2bld5kVU=
+
+Name: guide/images/schema_editor/section_extension-point-elements_2.png
+SHA-256-Digest: tCW2W8KQl+7hTbfl1ghh0sNPgKzEbeIP3Gj/m8AaGlo=
+
+Name: guide/images/plugin_editor/classpath.png
+SHA-256-Digest: DPb8T3fjWDAyHQcchk1lgaMu/IPBltRUFWyDR3dvPnI=
+
+Name: guide/images/access_restrictions/compiler.png
+SHA-256-Digest: fBGwgXR2/usLe2whhY9M914oqNyX/D4vRYfBxYIBJ/M=
+
+Name: tasks/pde_product_build.htm
+SHA-256-Digest: ZdxV6IPNNg5FWnPG0DcWuB4CgVBpZMk73DBj27bsovM=
+
+Name: guide/images/access_restrictions/hidden.png
+SHA-256-Digest: 531rruvgVL/8d2loRGzJV11PW8dUjumuwjzDnkWkl1M=
+
+Name: reference/api/org/eclipse/pde/launching/IPDELauncherConstants.html
+SHA-256-Digest: 7wd8jfZHVSyg74/ca430RZOBiyesUmNDuNZDQSH9Pfw=
+
+Name: reference/api-tooling/images/baseline-qf.png
+SHA-256-Digest: LSkiuQ9PvtK40WXtVZ2rtYTpohVfIDQgQG07aFxaDGs=
+
+Name: reference/api/org/eclipse/pde/ui/templates/IVariableProvider.html
+SHA-256-Digest: ClEsx2a6/Jcdk7VpIeEPePUrOUcsrj9c2qceK4+wuLw=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/TestTab.html
+SHA-256-Digest: vjqgg86dfm+6Ki4yrnRwnDUyT6aQAljCiiWrkF/wNC8=
+
+Name: guide/tools/editors/site_editor/site_map.htm
+SHA-256-Digest: qmu0RdfZluZxazPCNQBxxqDUwk60myj5ft8mbT7k64s=
+
+Name: guide/images/target_shared/location_selection.png
+SHA-256-Digest: gfJQAX/CoTUZG3GTVTcT20NYxf6u9r4NXsXFXdJ3kk0=
+
+Name: guide/images/pde_actions/externalize_strings_substitution.png
+SHA-256-Digest: MW8gobgrnA7t9UD9Wzp34tOWxiuV6TMuPhBDx60mrfM=
+
+Name: reference/api-tooling/images/usescans-pref-page.png
+SHA-256-Digest: oyb8tmM8N9DqZXGudH5esA8jU7tO31CHayvl90Vn4O8=
+
+Name: reference/extension-points/org_eclipse_pde_ui_templates.html
+SHA-256-Digest: S4lHEayec8heBjAed0S7Wh7R5UVbRLCQPfEm6HSax7Y=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginParent.
+ html
+SHA-256-Digest: eU2k2uPiFP2m1lhjFXq8nNT8iW7FAwT/xPrObd+a0U0=
+
+Name: tasks/pde_source_generation.htm
+SHA-256-Digest: euKilUIcDXvUJ9MmqLOf6SmhTmg7GgZNwd3+34SCB/4=
+
+Name: guide/images/feature_editor/information_sites.png
+SHA-256-Digest: 5TKtjyZNdFqWztSS5cKGtrTCCC2hsi9RGgftxiiOdmw=
+
+Name: guide/images/simple_cs_editor/cheatsheet_subitem_obj.svg
+SHA-256-Digest: aSXSUdlby4t4o+hReR2qmbSdmEZd4CgTkhZwx0CMfW0=
+
+Name: reference/actions/ref-pdetools.htm
+SHA-256-Digest: WXHoxEy/AP17MKBYIJfdEy3/iJb4s2rwn9JkHGsOodU=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/MainTab.html
+SHA-256-Digest: jdtr39WkZBUzr3sWgipLI/BNysZh8VoK6Bdcy7gCKo4=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/EclipseApplicati
+ onLaunchConfiguration.html
+SHA-256-Digest: QDi44xWH37gYsqD3Z9kzLdVyNTM5ZcBqAjnNkLzJYqg=
+
+Name: guide/images/simple_cs_editor/section_help_details_link.png
+SHA-256-Digest: HhJPJGmfvy38WrVRCBUrHRIyY9/jwqgqkUZ2x24j6Pg=
+
+Name: guide/tools/editors/product_editor/editor.htm
+SHA-256-Digest: 113zj8JIzgbkbU/H+XI0FYJEyQIpyCBNk8nX0/V1Es0=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/ITargetDefinit
+ ion.html
+SHA-256-Digest: TxhWxb8D1JDsH4MbcuFWvP2a6Zrvyih/GTTvPVqmt3Y=
+
+Name: reference/api-tooling/images/api-use-pattern-wizard.png
+SHA-256-Digest: N5wdai1cop39H5KgpF4/YgonqAaCn6A0o5EvtWKfVfs=
+
+Name: guide/images/simple_cs_editor/cheatsheet_intro_obj.svg
+SHA-256-Digest: 6flTK8le62PmzxgAnxkOwSuPDcBYQ73mfp8VOtSUrHY=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IFragment.html
+SHA-256-Digest: Rd3P6lwgfVAFgduVN0AQBGD+3C+1a8pmrtszOxO4fsU=
+
+Name: guide/images/product_editor/overview_testing.png
+SHA-256-Digest: cIhOJKOq52iPpSeNimHUlwSwzWAkgHsb+pf+swDHNFw=
+
+Name: reference/api/org/eclipse/pde/core/target/ITargetDefinition.html
+SHA-256-Digest: PluNEVo1yZdQzyy7nJyC/8fo652Xl69hMXGdH2WKhI4=
+
+Name: guide/tools/editors/schema_editor/page_schema_overview.htm
+SHA-256-Digest: MmeQEOijwcJ9VJKhgDaLvSTKpQzubzG30Ibgo1KRh4Q=
+
+Name: guide/tools/project_wizards/new_feature_project.htm
+SHA-256-Digest: gnZkjf9UPi2fyZ1hC1zEkhyZvzpw0Cy/jwUUAUsqC/U=
+
+Name: guide/images/views/perspective.PNG
+SHA-256-Digest: tf1RlOxRgEatxROFsp7Uvr09stmWVeG+GqS04cA7eGI=
+
+Name: guide/images/preferences/plugin_development.png
+SHA-256-Digest: 6l+x6Azp0EXSdU9uQd7vB27Lb5nDwF//Eqk1EqaPYZQ=
+
+Name: tasks/pde_controlling_output.htm
+SHA-256-Digest: Hhn842xaNZFxTUeGduIwidPktD7+g9iOfxfB5LsFnMY=
+
+Name: guide/tools/views/plugins.htm
+SHA-256-Digest: V7AlgJW+j0yYNc+jg//A0WlS7zHBWtlx6iJ+KI7IDjo=
+
+Name: tasks/pde_plugins_build.htm
+SHA-256-Digest: gmnIx3AOOcgzKzfn0Jo6DY/H74bVEcHpJxtF1Mfnjco=
+
+Name: reference/api/org/eclipse/pde/build/package-tree.html
+SHA-256-Digest: mGRxISxGVY0PWfuKlRsFgTmBYeK+Zn8dbPW/OgrxLss=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginReference.html
+SHA-256-Digest: qiyqxmvrRQqCH2UM1T04IZpePzU1blREJJrORJ/soew=
+
+Name: guide/tools/target_shared/edit_target_environment_tab.htm
+SHA-256-Digest: HDRJuw9MkPT80eirYxUHP251cX9yy6cf1PVfEE4Pfvs=
+
+Name: reference/api/org/eclipse/pde/core/plugin/VersionMatchRule.html
+SHA-256-Digest: YZrFUG3bzM6k0XXRxDpifmvnx2+H6CRj9IUUY8DxvPQ=
+
+Name: guide/images/preferences/compilers_build.png
+SHA-256-Digest: q12XsD3MHQ07d/sYNgriLABZqWN41sg8xW+pJ1zwdoY=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IClasspathContributor
+ .html
+SHA-256-Digest: Cj+JjU+RIgE6tJbRycMO8hBNrTbh9wdr8R1hHBFrp2g=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/class-use/NoOv
+ erride.html
+SHA-256-Digest: h/DRRqZHoPPVq/bD7ys9yLETSib5EMSjkVMGosZm3Mo=
+
+Name: guide/images/target_editor/source_page.png
+SHA-256-Digest: 835Nre1F6iaCeRt0ln8deGjLhwgzvKNOGtFMqRtX1N0=
+
+Name: guide/images/schema_editor/section_attribute-details_2.png
+SHA-256-Digest: MPOyciWd9mFuajof+Kp5pPVhJCnUbSaskSag5i9ToTc=
+
+Name: guide/images/new_wizards/new_ctx_hlp_wizard.png
+SHA-256-Digest: hK1Q670AD9zzs/loRWAfNB5s9b5MyV4+aR1R4gx7gR4=
+
+Name: guide/images/simple_cs_editor/section_command_details.png
+SHA-256-Digest: M82V2GKHRlMKh4I9kslRgI+fENhqhupRoXzg+6OcvtY=
+
+Name: guide/images/schema_editor/section_schema-inclusions.png
+SHA-256-Digest: 8ce9WXxQ882mths6YqvXh3EkF3NBNPG1Ux9/V/70z80=
+
+Name: tasks/api_tooling_setup.htm
+SHA-256-Digest: k4Yfsk+KVfUliN1eEPCe5iFzf+uwrU+hmlg5qGU4ceE=
+
+Name: guide/images/new_wizards/other_category.PNG
+SHA-256-Digest: fjN8Xh8DHtVcgC7A/SjdXnnmZWwRB5+tcLtkNri7egI=
+
+Name: guide/tools/import_wizards/import_plugins.htm
+SHA-256-Digest: JLz8BWV7dTvfTDlQ/sgRnUdxJBjIf0Rs0H0EByVFM5Q=
+
+Name: guide/tools/launchers/environment.htm
+SHA-256-Digest: nvmd40NFMB90QruC1alv/CBJ5KSiFn27u3oSCCiimtc=
+
+Name: reference/api/index-files/index-21.html
+SHA-256-Digest: XT97pfpad7uEOISogTf27nHL0QebZDv8bsFOvseePFE=
+
+Name: guide/tools/project_wizards/new_update_site_project.htm
+SHA-256-Digest: bKTR7lTm6AfSkazG6TppdrGKj9iLn3HcKnGzryVQmjI=
+
+Name: reference/api/index-files/index-20.html
+SHA-256-Digest: JRCSR2tKhTGNWcCDJ7WzkFDrjr6e2XUq694tZi5vztE=
+
+Name: guide/tools/file_wizards/new_target_definition.htm
+SHA-256-Digest: Ffq//r6PlH1JIvvR0QXmCAZmDSL2nj+vu96qe1B3MT8=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginElement
+ .html
+SHA-256-Digest: nya93vMdpu1f4wc5JsqmDkS2wgTir45Jo2stdFH0MwM=
+
+Name: reference/api/org/eclipse/pde/core/project/IPackageExportDescripti
+ on.html
+SHA-256-Digest: Qxfsl9GFRuyaP48UVWArGX0qAqNuIc5t6tatrBk/th8=
+
+Name: guide/images/simple_cs_editor/section_help_details_id.png
+SHA-256-Digest: 6N3XQd9xHCjR0MeFKxJrpo1aJauKx21FImAmJbutnfs=
+
+Name: guide/images/new_wizards/feature1.png
+SHA-256-Digest: LoWFly4zSLu03QyRFyVX3Ve0I7Tj96GBheLYXph3e00=
+
+Name: reference/api/org/eclipse/pde/ui/templates/BlankField.html
+SHA-256-Digest: no16wPeCn5WkVgDvY2zhPnbUt94vDn1jCJB99+wu8/0=
+
+Name: guide/tools/pde_actions/convert_projects.htm
+SHA-256-Digest: WbVrNuGt9Os/znZujFsYXrNrYc6In6GCD2Z4TTxCEr4=
+
+Name: reference/api/org/eclipse/pde/core/IModelChangeProvider.html
+SHA-256-Digest: Do0u6ZDkbu7x8tpfS5VG3e6U5Z9FTV4iEtWsFpMeRpU=
+
+Name: reference/api/script.js
+SHA-256-Digest: DzGPhgWRQEK7ROeLVj7J+lRcowHECbbUh9DL0xxt3Zs=
+
+Name: guide/images/simple_cs_editor/section_step_details_2.png
+SHA-256-Digest: 9GwBR/gPyEXAEUJZKR0MZEzwsmL+t/cGWfNgJ3am3cU=
+
+Name: reference/api/org/eclipse/pde/core/project/class-use/IHostDescript
+ ion.html
+SHA-256-Digest: F5Gh2ZKsuXxZZb0F+Vpc4teWTNV0PccKLzT8gQfMQBU=
+
+Name: guide/images/toc_editor/topic_details.png
+SHA-256-Digest: 7RfuWFlZAdIX8T+nKdBo1vARuIqqJdE5hhza10g+p94=
+
+Name: reference/api/legal/jquery.md
+SHA-256-Digest: hrfjr2SvZdnlU8PDJkM2UaalM44Qt/cOKXmAWNemgPw=
+
+Name: guide/images/access_restrictions/discouraged.png
+SHA-256-Digest: KhB3NFYJXT1jp2v8dm6AKty6BpAKGndrFHUnxcJKCAU=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/ChoiceOption.
+ html
+SHA-256-Digest: VUm8Oi7NL2Vu64Efo6Jxt9j+KEu6KbdJzUP7N3BnjMk=
+
+Name: guide/tools/editors/feature_editor/dependencies.htm
+SHA-256-Digest: JvL3ADFFCDnnCoPGa9r7mTghptpycmLZZpY59ZBUij0=
+
+Name: guide/tools/pde_actions/update_classpaths.htm
+SHA-256-Digest: PlmNVz85esBGCsDRWpEQbr9XY5rjuAts0tndWz0nhhA=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/NoReference.ht
+ ml
+SHA-256-Digest: aw8TD7NEGEamNGf5zqkxCLd/TkP22r5YJX2zWBqwaxQ=
+
+Name: guide/images/target_editor/environment_page.png
+SHA-256-Digest: c/naOuM/9vRcQoI9X44e974BA53C2vtyi3mD7VxOfhk=
+
+Name: guide/tools/editors/manifest_editor/extension_points.htm
+SHA-256-Digest: L4yVP52s/+0v2QuPNrPsqb0J9eaw6ppRTNo/DL3/bE4=
+
+Name: guide/images/feature_editor/features_details.png
+SHA-256-Digest: EQsqug3BXpJ2D8K5UyWDGD0wPQ33xDyjJH7ghiUMA4w=
+
+Name: reference/api-tooling/images/filter-dialog-qf.png
+SHA-256-Digest: sXzfY7uKF5l9u/n0jviKALZYMM45+CNTsLjhjObZDMw=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/ComboChoiceOp
+ tion.html
+SHA-256-Digest: VRygpGHP9q20uubOFRjNNUtROOieCbCjjn1LVkNBsg4=
+
+Name: guide/tools/project_wizards/new_plugin_project.htm
+SHA-256-Digest: Uozo6TvdI/vujib4IY/0RHHw+7LSKhqb19EGV6G/7og=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/package-tree.h
+ tml
+SHA-256-Digest: IeWhRvWbLkfOtyniI2nzhw4yhprPnCbd6LsdW24HveE=
+
+Name: reference/api-tooling/propertypages/ref-errorswarnings-prop.htm
+SHA-256-Digest: 9wHYfcr+dIYxgy01FmPdmKWuHUJ4cDyeYuzz3Ar/tnE=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/ITargetLocatio
+ n.html
+SHA-256-Digest: mYS9QwYRDXAvQ3yy5u5xipjmx0QNTRKfj70jyooAZGY=
+
+Name: guide/images/new_wizards/feature_explorer.PNG
+SHA-256-Digest: 0OizEYTAhH20aKolQnn/icy4raSfZ5mmJf1OfVgb3KU=
+
+Name: guide/tools/editors/composite_cs_editor/editor.htm
+SHA-256-Digest: rOLlWOI0E6zYZJ9DwSSEe2ftAzxdQ+g8xH6iQiZxXiQ=
+
+Name: reference/api-tooling/ant-tasks/apifreeze-reportconversion-ant-tas
+ k.htm
+SHA-256-Digest: gjPkn5WU3KOPW+HbOA4c+haIypniPH764SoyZ4WVUJ0=
+
+Name: reference/pde_builder_config.htm
+SHA-256-Digest: l8HnEWZ2Fvt0D8+kqD1QGhxj0oCDGfsRpuoSM2GK8Xw=
+
+Name: guide/images/import_wizards/import_categories.png
+SHA-256-Digest: B2HbOKWDf714iJgt/5hafRugBeKeycBwz98crgdW5ew=
+
+Name: guide/images/schema_editor/gel_sc_obj.svg
+SHA-256-Digest: 4BkvdOlX+SydOpsBDfPn7pLEEQrOGM1dI/eeoyGlgpw=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/MainTab.html
+SHA-256-Digest: DKk2jzRitXZnf14bCqsQ0bUEmkVEMrtj2HXNGHh0uGw=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/TestTab.html
+SHA-256-Digest: PyT/Sco0tyUhC+UoxTQMiR6msyT4C0/y894BQ5xY50o=
+
+Name: guide/tools/file_wizards/new_schema.htm
+SHA-256-Digest: /pp7uoL0N+vzth9R6dqxN/JlN8MK51/YehBYoV66sj0=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IEditableModel.html
+SHA-256-Digest: Jr94dQSj6xvBf0CcY6UXf4WcfKLfqEEyTQ3IC0rjGEk=
+
+Name: guide/tools/editors/simple_cs_editor/section_introduction.htm
+SHA-256-Digest: M4smk+c3aBlcM3/t3HbncwWqipsvJEqJtHXwMWjfZQ8=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/ISharedExtensi
+ onsModel.html
+SHA-256-Digest: T66mj4wz+eRfJtGF8aHb3UcCe/ZTKTpTcnCngDqp3bQ=
+
+Name: reference/api/index-files/index-7.html
+SHA-256-Digest: /2t02oxZreEPQFTWQY29d9YWYh0g3Ze3CANvaYC7QVw=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IIdentifiable.html
+SHA-256-Digest: YuweMTfpVga1VWU/RdDAV/YI3D2LrWb4CyCWxUEyDrk=
+
+Name: reference/api/org/eclipse/pde/ui/templates/BaseOptionTemplateSecti
+ on.html
+SHA-256-Digest: mYoMRnTidfCz3IUTpOPN8RBFDsspSqUhBQ5CMR1FltE=
+
+Name: reference/api-tooling/api_javadoc_tags.htm
+SHA-256-Digest: JXlppB7noNxd7FLQwKNnn4tBuUg3V1twdM/mzISVCnE=
+
+Name: guide/intro/pde_overview.htm
+SHA-256-Digest: 7SdJxS73AW3NofANjHX3G+9MQ4Zm6IKBiiMFLgluDEI=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginLibrary.html
+SHA-256-Digest: wCsJRluXVsoBsjfZbRiyPlv+88Q4n21quFkN8bWvAp8=
+
+Name: guide/images/tasks/import-from-plugins-view.png
+SHA-256-Digest: C/bRQo15kvt4Jdom7SASMQevx6APrEaAdik+Y9auCRc=
+
+Name: guide/tools/file_wizards/new_cheat_sheet.htm
+SHA-256-Digest: d8NRBioHo1pmDXQXvwPUQEH6ECp8khXzyUeUEDyGME0=
+
+Name: guide/tools/views/image_browser_view.htm
+SHA-256-Digest: 6KzxMrvGRMts3nMq6dJ0cy/JrvKy+ldwfrblylMu9q4=
+
+Name: tasks/api_tooling_remove_filters.htm
+SHA-256-Digest: PrHX77yQTl2n7bm3hkbj/QE1JkjS2KI6HIymQx1ZGio=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/IVariableProv
+ ider.html
+SHA-256-Digest: FEd4lRCqhYC8/vTjsWLJbhIQsDFGhnQRYBxQt0PvJAs=
+
+Name: reference/api/org/eclipse/pde/ui/target/package-tree.html
+SHA-256-Digest: B7c8DmzBokAaC8hlXPvQihcXTlhGk9ahs1yV0wz2Z4M=
+
+Name: tasks/pde_p2_buildtasks.htm
+SHA-256-Digest: rQfY+zsFwbMMxpFtYNDFwomw8RBS8vwFU1joXb3mcPY=
+
+Name: guide/images/new_wizards/user_assistance.png
+SHA-256-Digest: yvbEXneUGyDZnA111XDYQqkbz6MLC8xc1fyiUT6CEe4=
+
+Name: guide/images/schema_editor/section_attribute-details_3.png
+SHA-256-Digest: XdEAdcZBnhROKa15Yd4feicQj/2YuPUzbh5BA6sFj4A=
+
+Name: reference/api/org/eclipse/pde/launching/package-summary.html
+SHA-256-Digest: VnIVWgbC+M2iZryAKkQFw8N+3KU/3OFZ2091n6xzMHc=
+
+Name: guide/images/views/target_state_view.png
+SHA-256-Digest: 7iifRQFqI+OKoBCX55B3qlLKK20kjlU4rZV2dZMLA9I=
+
+Name: guide/tools/editors/product_editor/launching.htm
+SHA-256-Digest: sbw3eOwJ6LEiR5LnQowMx8IhFffI0uLpd8cw4yjp/34=
+
+Name: reference/api-tooling/api_since_tags.htm
+SHA-256-Digest: BFqJStrIGsb2BU8+nKzDsidazwE0+/OlkVqmzd3ed5g=
+
+Name: reference/api/org/eclipse/pde/core/build/class-use/IBuildEntry.htm
+ l
+SHA-256-Digest: EJWmJrB9PP9mXPEL1tnfN/3vSQtISet+wd8IeGFUr3Y=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IFragmentModel.html
+SHA-256-Digest: +cKIyjsGuX0rWZsVwcAgI+ov8RsBAH4UC53QM/wIrzA=
+
+Name: guide/images/tasks/plugin_creation_wizard.png
+SHA-256-Digest: nJMkEWfuraKRSAySyajDcXQOPd88ALBUPFLYt6e/C0k=
+
+Name: reference/api/org/eclipse/pde/core/target/class-use/TargetBundle.h
+ tml
+SHA-256-Digest: d8JeKE747nfPWJQx3EnoGrommJbxjHKvYALF5npjc9E=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/VersionMatchRu
+ le.html
+SHA-256-Digest: VTpsn2Wr2Fle4Vpd859ly2t7uPNQnWRuHhw6JXkpuWQ=
+
+Name: guide/tools/preference_pages/runtime_classpath_properties.htm
+SHA-256-Digest: htCEd6rWgH8iMp6PjPCNw0wE5wzAm34Hxk4eaIKHF3Q=
+
+Name: guide/images/product_editor/overview_definition.png
+SHA-256-Digest: +zz6k0UhV1pp6CDzOrlWjfhDKJDkBmAWsNQgDCv8zd8=
+
+Name: schema.css
+SHA-256-Digest: 0276AEARSrj5pebRj+x0KCCYtkMrvpfzT5oVr6rT1Yw=
+
+Name: tasks/pde_p2_integration.htm
+SHA-256-Digest: LeqIqLfbQaUJJwj9J/iTnNOEvhMdS+MsNHfbQEn5Rko=
+
+Name: guide/images/launchers/launcher_equinox_plugins.png
+SHA-256-Digest: AQ6Pwv/Ydtldumt3M63/fnA2+cFomb8MiBts1irnRP8=
+
+Name: reference/api-tooling/wizards/ref-apiuse-patterns-wizard.htm
+SHA-256-Digest: So65qpv9A0J+XRYM9t03obUKi4nc9GC/WDFiYFnzhF0=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginExtension.html
+SHA-256-Digest: +LLSklMisoAR1sJS56lLjTqqbAut0TwK9j+/T8N9kTw=
+
+Name: guide/images/schema_editor/section_attribute-details_1.png
+SHA-256-Digest: FY3YAnTVE9wL9kYrrVlJCZKKpe7YHdbSeoQtHy6I0F4=
+
+Name: ds_annotation_contexts.xml
+SHA-256-Digest: KCxjccYiXGSLN/iZxPX5BnT9jyIG38qgA6rmGzaKIkI=
+
+Name: reference/api/org/eclipse/pde/core/project/IRequiredBundleDescript
+ ion.html
+SHA-256-Digest: jR48kZu++fVSAJpSVcV+2j4aIH0rDsira85OvyIGNn0=
+
+Name: reference/api/index-files/index-6.html
+SHA-256-Digest: BTasa84L+upO6Gu+jPmmG1pVxAoptbRGrHsHhivRcDY=
+
+Name: guide/images/target_editor/definition_page.png
+SHA-256-Digest: jrsqnCXn1/VscEd6Vq5GtQuHLzbSioiyq5M0vJG3xuw=
+
+Name: reference/api-tooling/images/api-use-pattern-wizard-package-page.p
+ ng
+SHA-256-Digest: mJKABaXBMptPZws+6Pxh/ynqSTdx7WhsndBlKRcOgW4=
+
+Name: guide/tools/file_wizards/new_product_config.htm
+SHA-256-Digest: uHv56hEOdcC0if5jD4ZLcYrjZykwS308whcmjUbgNWw=
+
+Name: concepts/update_site.htm
+SHA-256-Digest: 4VG1KsvYOC3YbAIdqV65CuKvpbDlTo9NkpQ9Ig07GyM=
+
+Name: tasks/pde_packager.htm
+SHA-256-Digest: w3cjVZq7pmiHc64b8I+1iedWV5Cj109MQRQfpHcYUsw=
+
+Name: reference/api/module-search-index.js
+SHA-256-Digest: pRIC2IZDIvkfJEN3/oLDI0hhKC4+xEAoFGkDhHjRa3Y=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginModelFactory.html
+SHA-256-Digest: jWS87Np0owPlweG3L+6fl2Wn+USKsiYLj5p/KzJkDwc=
+
+Name: guide/images/simple_cs_editor/section_step_details_1.png
+SHA-256-Digest: 639Unamqf0veIfv/5TalvD2tUyL5hzRCqS9mR3jFr/s=
+
+Name: reference/api/org/eclipse/pde/ui/package-tree.html
+SHA-256-Digest: 2oT+w1cSpe3docSUEQHJlrDllvV8leo8z/PyBymOb/Q=
+
+Name: toc.xml
+SHA-256-Digest: B89td8zAYc9FFex+HsxoVMvMTkdV6nEYT/dMiky0fnU=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/package-use.html
+SHA-256-Digest: a8a8xFm1FegK4k26lyqiXpW2xF5ozQHU6Nf+OP8LN1U=
+
+Name: guide/images/schema_editor/att_file_obj.svg
+SHA-256-Digest: hzlJhyo18DQyKijNmctsY7MmkMl1KYvurLatUnedgiE=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/OptionTemplat
+ eWizardPage.html
+SHA-256-Digest: AZny0G0a0iI92VdbnEoxCjvsI2Tcsof6ds1ShPTFdEY=
+
+Name: guide/images/preferences/compilers_versioning.png
+SHA-256-Digest: kY38pHqyRVexpqAT8L+pOXLfuj4eEf3OC5zE7eZou9g=
+
+Name: guide/tools/editors/feature_editor/overview.htm
+SHA-256-Digest: 9qtAff+4Oqb1ER22817ub2IUZzNMOiQC63DVt0TbmrQ=
+
+Name: reference/api/org/eclipse/pde/core/project/class-use/IBundleProjec
+ tService.html
+SHA-256-Digest: Op8+7w00NA+Yw9L+OpVJJXPXR+QnpS171GU8NMdfGWE=
+
+Name: guide/images/composite_cs_editor/section_group.png
+SHA-256-Digest: I/MZHtlJZ2IHgy65bXSpoUfk0RKrRDu25DO1jD2s0cw=
+
+Name: guide/tools/preference_pages/feature_compiler.htm
+SHA-256-Digest: vTBzLKi7KMmbQJugfG7P2XSj1RWBIhkEeE9VhmhLviU=
+
+Name: guide/tools/editors/site_editor/site_editor.htm
+SHA-256-Digest: MFLfCQlSPK80fqH8DZ6T6ikbWuPh5paWQS268GFtJPg=
+
+Name: guide/images/ctx_help_editor/help_context_second_topic.png
+SHA-256-Digest: Vn0hBdV3QC46Xley/5bC/l4y89fYQoh7jimKa4Jwu7g=
+
+Name: reference/api/org/eclipse/pde/ui/templates/ComboChoiceOption.html
+SHA-256-Digest: KxhhftymVmEhy86eF6LBjqrOGzkjHX2eS374kAWPGqw=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/ISharedPluginM
+ odel.html
+SHA-256-Digest: 2EvlIYIKygX0NR0tF0bwIVyhh50lSEI+Tfez9dNyu8I=
+
+Name: reference/api/org/eclipse/pde/core/package-tree.html
+SHA-256-Digest: S3i2mdog5EpIZq9qqz18rb2wo+rY4CY9C+GlMghl0T8=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IModelProviderListene
+ r.html
+SHA-256-Digest: 3GfT93t98NAQmS+f+QoznmZ3+UKJR51PmlVgPwoCpp8=
+
+Name: reference/api/org/eclipse/pde/build/package-summary.html
+SHA-256-Digest: yLyPdLbZ/PdjhZ4D+njgmvUcgzI/wfpMRg/MDQaJ3bY=
+
+Name: reference/extension-points/org_eclipse_pde_core_targets.html
+SHA-256-Digest: ggkJ8RPsuJdmaxhEy/S7z1raHCdTAx7fHnCRHOsifsY=
+
+Name: reference/api/deprecated-list.html
+SHA-256-Digest: uAVoSuC0a7VeKmWuKo27jt6JzDXrn+kvsDpoLTqaMv4=
+
+Name: guide/images/launchers/launcher_eclipse_arguments.png
+SHA-256-Digest: KpmqX+2dXm1fYYiQSR5eVrZlQAHImWbiNp2rskenMwc=
+
+Name: reference/api/org/eclipse/pde/launching/package-use.html
+SHA-256-Digest: OYCg6Pw2ZnJKsXkAfMvjkCPZy3pTX72w+9vXwkiv+l0=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/TargetPlatform
+ .html
+SHA-256-Digest: 47paOWBFK+TK/XrliYvIPTkMK3y0kthOxZrOizJSxgM=
+
+Name: guide/tools/target_shared/edit_target_wizard.htm
+SHA-256-Digest: iGrNvkE2qzRnJXlxW1fqIubm5WG7GU8oQOZEjdnZj7E=
+
+Name: guide/tools/editors/simple_cs_editor/section_command.htm
+SHA-256-Digest: 4asZkuzsu+qbQ+wx1U4w9zLuLNHAR3o6VptyFmxZPPk=
+
+Name: reference/api-tooling/ant-tasks/apifreeze-ant-task.htm
+SHA-256-Digest: h3FSJwWmf0lkjdSu+0D/Y+ai0qvlziJl/VciWpdmgww=
+
+Name: tasks/pde_rootfiles.htm
+SHA-256-Digest: ycWQnmO2bb/XhYGeCv6Ygzm3GIw7RZG72/akBEd45kY=
+
+Name: guide/images/target_shared/target_file_location_wizard.png
+SHA-256-Digest: Fiaa9QhU+teJkaVPKVXQJomdlPG0/iSp16ZKBpinO1s=
+
+Name: guide/images/import_wizards/plugin_import_for_existing.PNG
+SHA-256-Digest: 2FkNc+cx+LuEx3+ocYnzjROgykGmIz4Zc0dqj+098l0=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginObject.html
+SHA-256-Digest: Kr0nmMihIF3vk6WRSvSagJ+jX/aw9cA5DdUid376AHQ=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/AbstractLaunch
+ Shortcut.html
+SHA-256-Digest: iX3S0oaijSmKKWgCq5bSMkJF0rqmQQ+idzt3T/+qqyI=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/BooleanOption
+ .html
+SHA-256-Digest: bGfls2y/cUQ0sDAuoPluBI7qolfne4Noxdx7meGVfms=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IFragmentFieldData.html
+SHA-256-Digest: pTF8hsmWF9yje4O/NIhxVwQIirRms0fu2FxfR759E1g=
+
+Name: reference/api/search-page.js
+SHA-256-Digest: iaZQeh5QN0k5HsB4fdwkXsiUlkS1PtBBk0ghNFZMDvA=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IModelChangedListener
+ .html
+SHA-256-Digest: x566FPOiuDjlMDWNlVcEXTKyuorDUJJiuwJtp4PEepM=
+
+Name: reference/api/copy.svg
+SHA-256-Digest: FKe4nd8IAM2GCxKzu2UnO2eEbym37QocUF5xgm8mQ7k=
+
+Name: guide/images/product_editor/launcher_ee.png
+SHA-256-Digest: MwZ6imkzqqQESYjLwtIYSjpBMZsxQ5LRvq/ZYEmXOvs=
+
+Name: guide/images/export_wizards/product.png
+SHA-256-Digest: 7T5Cjyy7AMycar3FVPAsbDsD+eHTyT5bBGgL+P2/3ek=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_reset.png
+SHA-256-Digest: AHUW74GYqajxTp5CAMBm6cgm7et+0NNbBr+IlwqMxl0=
+
+Name: reference/api-tooling/ant-tasks/apiuse-reportconversion-ant-task.h
+ tm
+SHA-256-Digest: k+rWArS8IMNptYXcv5gkaYYbZRma7IFdWbuQ9QmC8wE=
+
+Name: reference/api/org/eclipse/pde/launching/AbstractPDELaunchConfigura
+ tion.html
+SHA-256-Digest: M7a3BIi5QA/bm4kl8VpdA428eM2F4em2rP+TpZYmOVE=
+
+Name: reference/api/org/eclipse/pde/core/build/package-tree.html
+SHA-256-Digest: Ch+g3s0rP3zwosHzdVUpPdxBukMBsGozYy+appdFjdE=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IBasePluginWizard.html
+SHA-256-Digest: VJFe/JNuHavtQ9tlPH+4MEtMgkSbAZ+OEh/8RGUIKNw=
+
+Name: guide/images/ctx_help_editor/help_context_command.png
+SHA-256-Digest: e8gZ+MtKhBCdd4TNKct+Y5iVdKGQr6rtFiqK7u3d1s8=
+
+Name: reference/api-tooling/quickfixes/ref-api-version-qf.htm
+SHA-256-Digest: 2Hn5W+VxWWRmjR5qjD/ni+xESndmO2/qvbKMQU3Jp2U=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/TracingTab.html
+SHA-256-Digest: IDcob9dMPM+UOXHB7AMpezKn28KKtHx7s6+AcyUCIdk=
+
+Name: reference/api/org/eclipse/pde/ui/target/ITargetLocationEditor.html
+SHA-256-Digest: euAO9dURq5/Pb77gwDwqlK5Xa0t79/UrA0cnQfkMbT4=
+
+Name: reference/api/index-files/index-19.html
+SHA-256-Digest: BXdqN8OPP6jyUuwc2biIbdu4RAkoDLENOAhPDuYv+Cc=
+
+Name: reference/api/org/eclipse/pde/launching/OSGiLaunchConfigurationDel
+ egate.html
+SHA-256-Digest: 7QLuKFY72gCpiIcu5ZtCk09zgxRKKL9KktBjB7n197o=
+
+Name: reference/api/org/eclipse/pde/core/project/IBundleProjectDescripti
+ on.html
+SHA-256-Digest: PyUtshMWFpmsJuAfA6Mod5TlhrvLqk3iEuSBs4ydOcM=
+
+Name: reference/api/help-doc.html
+SHA-256-Digest: kdMrS6q82FKuPt5lkrekGQURJ1ZH8rZdYNxVZr0tK58=
+
+Name: guide/tools/editors/schema_editor/page_schema_definition.htm
+SHA-256-Digest: WSe0Guo5519LPbANJYeD3L04bqJU/Zbb6pgI7K1uGiA=
+
+Name: reference/api-tooling/ant-tasks/deprecation-reportconversion-ant-t
+ ask.htm
+SHA-256-Digest: n9ltuxQFWogUinPVmtWgNIce/vuSRecjtq2ktVuGgtw=
+
+Name: tasks/pde_compilation_env.htm
+SHA-256-Digest: DFmxXrYATyfSoUCCwXAAWtUg1kbgdYAIiOvZb98LFKI=
+
+Name: guide/tools/target_shared/location_edit_directory_wizard.htm
+SHA-256-Digest: /bFMiilk4KYDUEeGo2Jjo8AVxttDSKvqYWiJeA7IjHU=
+
+Name: reference/api/index-files/index-22.html
+SHA-256-Digest: 6ZI6xaITbS3/gTKyN3DM41eSAsFrKuFn0avHTXefE4Y=
+
+Name: guide/images/launchers/launcher_eclipse_features.png
+SHA-256-Digest: 8Ynwix1ZNeefNDLDijAMxbdSsD6eTihhY20qjqnuXkA=
+
+Name: guide/tools/preference_pages/preferences.htm
+SHA-256-Digest: 0DsAzQdNK5GrQyaVzXCKD1B1uX87YrscirPO9AyCgWs=
+
+Name: guide/images/export_wizards/export_wizard_select.png
+SHA-256-Digest: YGTzhNTyPMrdd4D6bKCbFlh6eNqVzgPrSU1y7yZvmFw=
+
+Name: notices.html
+SHA-256-Digest: 2R/2u4jg85Vw7pnfUdi0gowRG6v3AzgIuclbSBJ0C+E=
+
+Name: reference/api-tooling/images/version-dialog-qf.png
+SHA-256-Digest: jLfe65qfKHDIzualPZ+zecn9TmRIPctKs+EcNQZK/k0=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/PluginReferen
+ ce.html
+SHA-256-Digest: aQ5rQ1v40w6QwyHPdeIfo+Hrhj4tTBKazQGbs5mcr28=
+
+Name: reference/api/org/eclipse/pde/core/IClasspathContributor.html
+SHA-256-Digest: 795csfhaUg9CA32ZWO5eFA6Ru1Uax9Y2PYsDNFsPoss=
+
+Name: apache_style.css
+SHA-256-Digest: 89S/85u8M2Ypn65rbCR+LML49p0Z9DHNtUwtL8DuG1k=
+
+Name: reference/api-tooling/preferences/ref-errorswarnings.htm
+SHA-256-Digest: iIIcsvtdGleGOvNu6tYgikuJ9Onnsvo5w/BzCblTml0=
+
+Name: tasks/ui_export_install_into_host.htm
+SHA-256-Digest: 7OdxZGWMJdoyHQ4yYi5+G0eGhvlI2AU4HA0v5JO/oOA=
+
+Name: guide/tools/project_wizards/plugin_templates.htm
+SHA-256-Digest: l2XV4mrY0VKz0DwqmTlLzy6ORKWp2YsHL1V1VmXtxVY=
+
+Name: guide/images/target_shared/edit_target_content_tab_feature_mode.pn
+ g
+SHA-256-Digest: Sm15X1OOZUuMDfNiv0mIAh1ZuTduLODjRut6BkMHdfI=
+
+Name: guide/tools/editors/manifest_editor/access_rules.htm
+SHA-256-Digest: 3ZWDSDCw9LVBfBwJzVl1JcQ5pnPCyVDoR6Tz5t9KnTM=
+
+Name: reference/api/org/eclipse/pde/ui/target/class-use/ITargetLocationU
+ pdater.html
+SHA-256-Digest: BKZGfvFw3o4kLNSK3vuXiTv/seZ3xhuEONnYESXcjp4=
+
+Name: reference/api/org/eclipse/pde/core/IModelChangedListener.html
+SHA-256-Digest: 17At9f8Q87sennqUrseSADTjneBVe1IwIX1Ym9/necQ=
+
+Name: reference/api/org/eclipse/pde/launching/package-tree.html
+SHA-256-Digest: WisG4sh5o6yL+0zgBAUf7KWeS/imtHwJxj5FXLIWEEw=
+
+Name: reference/api-tooling/images/api-problem-filter-prop.png
+SHA-256-Digest: /jV3yXy9KmWn4djdRJ6+Ri2StVvP3jn5Ib5SfpkyMW8=
+
+Name: reference/api-tooling/images/version-editor-qf.png
+SHA-256-Digest: XXBnbSC1UAIoOKTBGmPpOJZWozk9ZdNevJGpfpuwZ6I=
+
+Name: tasks/pde_customization.htm
+SHA-256-Digest: zKwOp8dZmL6tAUtDFGMKbz74CkX1APadJy01QOKRiIU=
+
+Name: guide/images/plugin_editor/new_extension_wizard.png
+SHA-256-Digest: INQGhAvkNb+2wSMQYBczhewCPGgVAZj/X2H3sjB5sHE=
+
+Name: guide/images/plugin_editor/binary_source.png
+SHA-256-Digest: bG4LDnNGys4Rp8OIurbK4dsRdWhzssSAGE6+2Ad341E=
+
+Name: guide/images/product_editor/launcher_program.png
+SHA-256-Digest: rIkWazNwSGfpW0hgxtd1xcMf/ayU/N2/9d0a5VNGHNc=
+
+Name: reference/extension-points/org_eclipse_pde_core_targetLocations.ht
+ ml
+SHA-256-Digest: YbJ3DQu9raoCgM5OqXJ0GPRgPd6t1xPUC+HPGIsOVg4=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/BlankField.ht
+ ml
+SHA-256-Digest: quRM5ja6hLobOCdC1RqguJZP8teeXVBPmmak0QLBkDg=
+
+Name: tasks/pde_p2_productbuilds.htm
+SHA-256-Digest: O/6EtlngDIoVleQOjPWE3WynopUOfDfRniTd8WmQEYc=
+
+Name: guide/images/target_shared/select_implicit.png
+SHA-256-Digest: f8wHceDZ2oMsQ8hRpE3wSMm5V8ZqWnjlMxx+Z1MLfsE=
+
+Name: reference/api/org/eclipse/pde/build/Constants.html
+SHA-256-Digest: doM+dKH3F9Nx4GMCHr5N2Y3ekjK+cQERPry/J7QVDTA=
+
+Name: guide/tools/project_wizards/new_fragment_project.htm
+SHA-256-Digest: bAIH9L0odeu+JkH6VKw3xh5Y8P+a/o5QdM1UZVwJRSs=
+
+Name: reference/api/org/eclipse/pde/core/target/TargetEvents.html
+SHA-256-Digest: xCMd4Kv6gaN44CBAPMeTfVJSWXnA39H7Quelj8cuKFg=
+
+Name: tasks/pde_p2_reusingmetadata.htm
+SHA-256-Digest: sjYVb5lWAfPutVffl1pRkJtWZXex8HGEYPAV4vIpPB0=
+
+Name: reference/api/org/eclipse/pde/ui/templates/BooleanOption.html
+SHA-256-Digest: FGnYzoczZ7qwRC/zbfYHkJroOwOnl41LGW8GrWLEUk4=
+
+Name: reference/api/allpackages-index.html
+SHA-256-Digest: lxTP8JV4KohzfYEtzku+rYOKud0YS6zFXpZOyKmAaIU=
+
+Name: reference/api/org/eclipse/pde/core/plugin/PluginRegistry.html
+SHA-256-Digest: WukAARLTc/8lpspg/3qHvUR7SLvIaX8Vb1rI9FhYDAE=
+
+Name: reference/api/org/eclipse/pde/ui/templates/TemplateField.html
+SHA-256-Digest: CIdn7feumzNiYn7DhAoSd+YxAcnHamsmebSIALiW3iI=
+
+Name: guide/images/product_editor/branding_about.png
+SHA-256-Digest: AuCvZX8SIoFzKFeukyEedAFCGFt4fZEHxy7gJvgljoo=
+
+Name: plugin.xml
+SHA-256-Digest: b7TxKVaSoIMywByvBzmiiBhN2UyllHyyaQsH3ViFfeQ=
+
+Name: concepts/fragment.htm
+SHA-256-Digest: on1grrs6kPWJT8tkEhObP5U+8hrCt4f6WJZ2ywiWcbQ=
+
+Name: guide/images/feature_editor/plugins_details.png
+SHA-256-Digest: /gcZCJ2jdzA6RpwS1V6lkN5utPAY5tbvPvt8l7brXhU=
+
+Name: reference/api/package-search-index.js
+SHA-256-Digest: OJzXaB+VhBqyWWNoqas6BvfeynMZwiOGXGVz5iRgASI=
+
+Name: guide/images/schema_editor/att_class_obj.svg
+SHA-256-Digest: 4WQI/NCp+NgGi3dKpM96SvALkX4r/O2IvVtMW1bJMCM=
+
+Name: guide/images/export_wizards/feature_available.png
+SHA-256-Digest: qUYCRajl/cI1GLleIAKr8mv629hvluOJTLpHFN7BLYE=
+
+Name: topics_Reference.xml
+SHA-256-Digest: yVRGgUNrj+RSdYD5jNVu+lIoZ19KMiIxmmMaEu+f+A4=
+
+Name: guide/images/tasks/baseline_dialog.png
+SHA-256-Digest: Jzy4faEZ9DECD3PgGzl2Cb/XOGvwpTX2yg+4fL9M9Lw=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/StringOption.
+ html
+SHA-256-Digest: oNy6Uzw8wGFsAsAobwPFEq0GaI1kcMQlHnPxhD8Fm7Q=
+
+Name: book.css
+SHA-256-Digest: 9m/T0Dnl4U0u6PgmbdBlbggCYtRFqXDdqJMJdGPpfnk=
+
+Name: guide/images/access_restrictions/friend.png
+SHA-256-Digest: vZrJ2/tuCWH9o1zksl4ybDRWm+UX04jxYcPnRNn5MRU=
+
+Name: guide/images/pde_actions/convert_project.png
+SHA-256-Digest: h78Hw+msd1QgmaV7z633BwnD7vrxaJUyMTD9I/xcfz0=
+
+Name: guide/images/preferences/editors_xml.png
+SHA-256-Digest: dBg6DTpb+QxqXbeKrYDCr3zsJ2i/yXa9TBqf0hNu01U=
+
+Name: reference/api-tooling/views/ref-api-tooling-view.htm
+SHA-256-Digest: nnl2JCCxWGsOMqrKg8XYrXfQEc7nqZbtOjc15y3kOuI=
+
+Name: guide/images/preferences/compilers_features.png
+SHA-256-Digest: FTwqjGN2OxaJlAQLpo+/4azLsbFMteoJR0cyUVTa2SE=
+
+Name: tasks/pde_fetch_phase.htm
+SHA-256-Digest: klgSNJoqB4dtLZaMgTkrstuF6n7X+LJdH7f0ahHaBbU=
+
+Name: guide/tools/file_wizards/new_ctx_help.htm
+SHA-256-Digest: 2lPq7DoBF60F1sg/vnmaytjSV+fYzS2PoRAeSV6dJJI=
+
+Name: contexts_PDE.xml
+SHA-256-Digest: uuUUJ0Fo4nQElQ5r97KDnKQNyE3nLGCnTiKozO83Q4w=
+
+Name: guide/images/target_shared/edit_target_implicit_tab.png
+SHA-256-Digest: eDxDfskttM+ZZc2HQrE74aRXfEvX0sWaaSxYxdqzzas=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/OSGiSettingsTab.html
+SHA-256-Digest: MaRH7B+ZS3Its0RPVCBf1n3zNJ+73m+VqD1E90pGwew=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IPluginContentWizard.ht
+ ml
+SHA-256-Digest: aHvi4J6qblsuG8pY+fKEdnSRv77MbRsNYSu6SH+Jcz4=
+
+Name: guide/tweak.css
+SHA-256-Digest: Q31lPH0pIaQsHJ14LMA7Y7nko94mJCtdaGcjMY67sDw=
+
+Name: reference/api/org/eclipse/pde/launching/PDESourcePathProvider.html
+SHA-256-Digest: IQyUsAW2rgKSYNhctBv7vxRT729ton/MV7HM7gqnQyk=
+
+Name: reference/api/index-files/index-5.html
+SHA-256-Digest: QK3n2pHnPiZT7zCxO0aHv3M4YSqvAjlwXKt6rc8pkZs=
+
+Name: reference/api/org/eclipse/pde/core/target/TargetBundle.html
+SHA-256-Digest: 70R6sM07CjOqutvhrjT6ZWki1IKj59mJ2gD36mjVDYA=
+
+Name: reference/api/index-files/index-14.html
+SHA-256-Digest: LKKFRe2WmJ/6ob/SpqvwpqZR60n+CntuFN3uJ30yH4c=
+
+Name: reference/api/org/eclipse/pde/core/ModelChangedEvent.html
+SHA-256-Digest: ZmQeRqtja///x/nnXuWZ+B6xhix/SfdQHnLHpNK97pE=
+
+Name: guide/images/simple_cs_editor/wizard_register_cheat-sheet.png
+SHA-256-Digest: ttlYMcp23nKfJdDXWexD+XZPuH+WcCwix0cZsag/GwI=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginParent.html
+SHA-256-Digest: j8MA+nK5nEi3Y/ycQYgmofLSWkPPAWLEm/UKdqHYSTs=
+
+Name: guide/tools/export_wizards/export_features.htm
+SHA-256-Digest: waymMA/++P3eChIUu6JEppHlhCtutyiPyISDrtNSBZs=
+
+Name: guide/tools/project_wizards/new_feature_patch.htm
+SHA-256-Digest: /lcmGTMV4dvYIPiw7uu+isgjZtaRFlfppafbRxq18oU=
+
+Name: guide/images/simple_cs_editor/dialog_composer_details_3.png
+SHA-256-Digest: DvJ6uugBuCG7uHOBPaqNujCFDHNqXc/F1SJVhro2Btc=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginModel.html
+SHA-256-Digest: TywqaP2HzPzGU60rJRges7n4xWz2XIcZGueugFTJqBw=
+
+Name: reference/api/org/eclipse/pde/ui/IExtensionEditorWizard.html
+SHA-256-Digest: LtF0XFVRks7DzHpP5WDo6j+QM1B5dz8Bcuj53ehQW68=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/ConfigurationT
+ ab.html
+SHA-256-Digest: NXTy9jXByqc8n5fRIgc1eYgpmiE+ZQc2WuH+/QEZuDM=
+
+Name: whatsNew/images/product_updates_names.png
+SHA-256-Digest: f43ElxqAJLC9edKxUXuIq/MjJBNJMszXTCqE2B44Qws=
+
+Name: reference/api/org/eclipse/pde/core/plugin/package-use.html
+SHA-256-Digest: CF1gd0dXVagaXS2Byl+Y+Y8mQCmS+AugzQeEhHVgI0c=
+
+Name: reference/images/pde-tools-flyout.PNG
+SHA-256-Digest: OEXvyL/fBWqlqjKkvgJWGzSCGR2KlQvCqiMuGQqkdKM=
+
+Name: guide/tools/launchers/common.htm
+SHA-256-Digest: gffXKUANsYO0DDoWX0NwWlAQ9580idgO+/7gWpWueiM=
+
+Name: reference/api/index-files/index-9.html
+SHA-256-Digest: Ag4Su99PLkk5q4FiYJ4MgpVxzCXIRdwB+SIqnPonaOA=
+
+Name: guide/images/composite_cs_editor/cheatsheet_simple_obj.svg
+SHA-256-Digest: jOkEmjwE2xWGLYjxvayKg51XZmQl4okB5frsLUYKklI=
+
+Name: reference/api/allclasses-index.html
+SHA-256-Digest: xuNhwY7zNj0YS5Kmu17hqUXHj+8yDQ+JAUIPkxHwAQc=
+
+Name: reference/api/org/eclipse/pde/core/IClasspathContributor2.html
+SHA-256-Digest: 1XDvfV0oG/j2lvcUeuo+q96DnEu+ofws0bhMNXYz5Lc=
+
+Name: guide/images/target_shared/new_target_wizard_template.png
+SHA-256-Digest: 8VI7Sn7pUlTh22g/MoWlz84NM51BUgXs1eoJouz0iqU=
+
+Name: guide/images/new_wizards/bundlizer2.PNG
+SHA-256-Digest: AAMz9nTH8W77Y3wZ5M4A8B4yRYWlW9CaF8uclQKXjVY=
+
+Name: guide/tools/views/plugin_dependencies.htm
+SHA-256-Digest: dpxUgo+s+xH84RHRBGv7u54W9DTE6GPTcsWEWwjjl7E=
+
+Name: guide/tools/editors/feature_editor/information.htm
+SHA-256-Digest: 6eo4yxJkWBFhWzzmOe/8rwGDcr4Av/e170lBo4OLVp8=
+
+Name: guide/tools/editors/simple_cs_editor/wizard_register-cheat-sheet.h
+ tm
+SHA-256-Digest: 2+YtEV9ptgeQqzimW3jLNr5Ie1775v07RUiT0E2NLCU=
+
+Name: guide/images/target_shared/new_target_wizard.png
+SHA-256-Digest: l7J7n7kJfK5o2JH5WBCUg6osIvQaGejoe4NnBAwAjNI=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/OSGiLaunchConfig
+ urationDelegate.html
+SHA-256-Digest: Bm1wC7Or/YTKHr2qzt0CNhGr7s5uV5sGQHZdAXmt2+E=
+
+Name: reference/api-tooling/ant-tasks/compare-ant-task.htm
+SHA-256-Digest: v/6RCRcR13e/eHU4kKaSYQghc+9osGJoaKvBkL9rD7E=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/BaseOptionTem
+ plateSection.html
+SHA-256-Digest: 42hQcP7N8pGigjc3LdTZsKvdsCVgKSlRwiGIMiytdFM=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/class-use/NoIm
+ plement.html
+SHA-256-Digest: kDWtiZBw6N/uUFmiGb0sp7/Oe5i4mAs/oOgSNNTVFwE=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/class-use/NoIn
+ stantiate.html
+SHA-256-Digest: T2cYIRo2XwsYQRguu+Hy8EA9mdOSXuJIG1qHcoSE66A=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IPluginSourcePathLoca
+ tor.html
+SHA-256-Digest: jIz5UqcJFXjDr2qKAWZBTBKXEZTUdsjQphE3fanFNEo=
+
+Name: reference/pde_feature_generating_build.htm
+SHA-256-Digest: 4/oauJHvU6J2+KmmGLpsjPpud2OJszBBeD8eZF/JizE=
+
+Name: guide/images/product_editor/splash_location.png
+SHA-256-Digest: jL5uLVfqggGgqfglKqgcAvYrc4dJz8u2Pn3ZEbQwRE0=
+
+Name: guide/tools/file_wizards/new_file_wizards.htm
+SHA-256-Digest: ZJfinugP/7dAzWNFJfeVsiyk6OjN+izfj1MoYsHXreA=
+
+Name: reference/api/org/eclipse/pde/ui/templates/PluginReference.html
+SHA-256-Digest: 0f5zvdlnRxpjLq4u1pRicugnU3swftF8l7zFxL3e2U8=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/JUnitTabGroup.
+ html
+SHA-256-Digest: hMGl/AcR72Lz/4sZpJvB9QaQMmlJQwImzNgulhlEaak=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IFieldData.html
+SHA-256-Digest: bjKv3C0PZkJuitYak0dhtRPe2Gq2st5SKjznN+BX6+c=
+
+Name: guide/images/simple_cs_editor/section_step_view_1.png
+SHA-256-Digest: FI/tPSH7L+5kAt1Ilh5OZyCOM4Ea177JrS++6OO7pjY=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginExtensi
+ onPoint.html
+SHA-256-Digest: OnD0j2dRqzdKvb+wmF+LPSI76gbg94Fj9M8k5XTgVvg=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/PluginJUnitMai
+ nTab.html
+SHA-256-Digest: LoY7c+f8XrhVymefN6g1tj1Qkquy6wTjUTvcTsPXg8s=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginExtensionPoint.ht
+ ml
+SHA-256-Digest: sHyRY+JqCrSjVx0rAkSIViRl5Olnz9Pdm4apdxtYoeA=
+
+Name: guide/images/plugin_editor/filter_pages.PNG
+SHA-256-Digest: Yu5V6/rMc2xvByxkHvoLEDfnAlzUtxIEaIsmWBEa1wM=
+
+Name: guide/tools/launchers/eclipse_application_launcher.htm
+SHA-256-Digest: yw9cIQ+/ZxaWs9a+USUQ5vIJbiPjRnTapHbrXFlpKFQ=
+
+Name: guide/images/schema_editor/section_documentation.png
+SHA-256-Digest: PXpjAzCMgjQftIR/9OQtf7pN+m41xKWwsPzL37zTEBM=
+
+Name: guide/tools/editors/target_editor/definition_page.htm
+SHA-256-Digest: c9l8NL5Xp6yGLzLBHiZuWqFo1NzDfADJ+O6Sx2FGDLE=
+
+Name: guide/tools/pde_actions/organize_manifests.htm
+SHA-256-Digest: /3nPsixRQrzxi8gaMuTVfM7fWMYuG9UqLgflYeglApY=
+
+Name: guide/tools/target_shared/edit_target_implicit_tab.htm
+SHA-256-Digest: 6DvfDnPKjZU4UkeQ4o+3S9Qd8Rae+N3CyXkHw2bikKQ=
+
+Name: reference/api/org/eclipse/pde/core/IEditableModel.html
+SHA-256-Digest: 4JAD+x4UbnqwvJhd6hcyYAURofBdLnSFn2rtQYl+n+4=
+
+Name: guide/tools/editors/manifest_editor/dependencies.htm
+SHA-256-Digest: R+37KWVfBn8DT9XBVMU2rn3JS8k5t10GSE3kDLeF9dM=
+
+Name: guide/images/toc_editor/toc_section.png
+SHA-256-Digest: ipfXBhof6EY5TjPeh8EsikPy5Za/T0XjcvdmaFAGeww=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/RadioChoiceOp
+ tion.html
+SHA-256-Digest: Z3UyVzyL2NB3Yo43SJSh9XWcGoNXjFZd54Z7Aca9WQM=
+
+Name: reference/api-tooling/quickfixes/ref-api-sincetag-qf.htm
+SHA-256-Digest: lDBxsQ46SCul6F9bn1Ez6NhaDcjwwuH41jLrHdr+0BQ=
+
+Name: reference/api/org/eclipse/pde/build/IAntScript.html
+SHA-256-Digest: PT11yTs3sVgwZ0ImQeV6RhaH6YjjBehnm5rxIh0t+GE=
+
+Name: reference/api/org/eclipse/pde/ui/target/class-use/ITargetLocationH
+ andler.html
+SHA-256-Digest: s9P925CdZ4+4ydrgeWCdPfyBqIo2utlV5kmJs5/SJmw=
+
+Name: guide/tools/launchers/equinox_plugins.htm
+SHA-256-Digest: P2WU/aR1MnUxEem0NnWex7WChIh0gJEwBGHiwfKkla0=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginBase.ht
+ ml
+SHA-256-Digest: ej42D+htwAVIEvvkdfKa0JL90zlqV8GzLa8GXvrRlxs=
+
+Name: reference/api/org/eclipse/pde/launching/class-use/AbstractPDELaunc
+ hConfiguration.html
+SHA-256-Digest: 6dgdTIpqwpps8D/FThUc5uB79AZV7iXD+irSy3de/uo=
+
+Name: guide/tools/views/views.htm
+SHA-256-Digest: v8/GlpKotn7k6nLXLrIvPKuS8ZZef5TGGNUQ1K/iF5o=
+
+Name: guide/images/target_shared/edit_target_wizard.png
+SHA-256-Digest: vqqHIhXLytfSezaC6BHmLZIkbVJ+EdCHtBPlzI1VUh4=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_link.png
+SHA-256-Digest: 9O2WalDfMvw9Q1MChdvdobSp1HB9pG9ct8XHMLusxbE=
+
+Name: guide/images/simple_cs_editor/dialog_composer_details_2.png
+SHA-256-Digest: j5tQ07KDZmafMBQiWMA9AH+/FSpS7zMT3EPP1PIggJA=
+
+Name: reference/extension-points/org_eclipse_pde_core_javadoc.html
+SHA-256-Digest: zj0AWBOeIq/fGhEZX+QzEuXIiqSHeHqi89uiErY2UKE=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IFragment.html
+SHA-256-Digest: mwXVXwWj1oSGpMrxvEAyXvjiKd5TnvI0f4Ol6U+6ZWA=
+
+Name: guide/images/simple_cs_editor/section_title_details.png
+SHA-256-Digest: vV8S7rLVaMapvrm3XsBoO5Qg3Igp49+dnxt0668AeJo=
+
+Name: tasks/pde_feature_generating_antcommandline.htm
+SHA-256-Digest: jd31uyurZFKhmbvPc6Yk6VCkIZQ1Hn7KjvGznrr+5/M=
+
+Name: guide/images/target_editor/content_page.png
+SHA-256-Digest: 4LlEBNovGYhKvo3pSlLptFndU6Tp3tFAdSExg2m6kMk=
+
+Name: reference/api/org/eclipse/pde/core/plugin/IPluginElement.html
+SHA-256-Digest: VqpESJsRpy764uEm56hnQh4g3vysq8tEG5VbAOUGZYc=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/AbstractChoic
+ eOption.html
+SHA-256-Digest: 5EbtoXule2Ky895sWCbT5sPyqDNSogtswhGiuUW+uro=
+
+Name: guide/images/preferences/target_statusbar.png
+SHA-256-Digest: /O3Z9Y7suvwq3YTxoDZC7juNRKLZeIbKbJlT3G5+9kY=
+
+Name: guide/images/simple_cs_editor/section_introduction_details.png
+SHA-256-Digest: N/Z3Eg0wjw+jxMB0wkikOYbA8N82aUjQ6vfJb87D6WU=
+
+Name: tips/images/pde-configure-problem-pde-compiler.png
+SHA-256-Digest: GgBPOKP/pYVcsSQQXZM6zDmVq3RCeBFvw27vWSuiUBU=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IClasspathContributor
+ 2.html
+SHA-256-Digest: 9IxnzCYMMbO/s4OKsDGZOGElo9zdSwG8yPGoEFHpUdI=
+
+Name: reference/api/org/eclipse/pde/ui/class-use/IBundleContentWizard.ht
+ ml
+SHA-256-Digest: 9ZchHIBH8nWvtL2OX1Ye6o6xYzpr62Y9weU18+BQyDs=
+
+Name: guide/images/plugin_editor/dependencies_automated.png
+SHA-256-Digest: mO3UuCnxLDxU4IJLwcT4xNj+NJLQBXzj3XO/VPsEV9c=
+
+Name: reference/api/link.svg
+SHA-256-Digest: RnEgV9mIPcJ/7nnn1SB3W4hffico/kYLPD63hCNAVaE=
+
+Name: guide/tools/export_wizards/export_product.htm
+SHA-256-Digest: IszY2R3mh3Jd8cH9UUqOUT9v2ZXZq0ixzWvdqUEZ+xM=
+
+Name: guide/tools/launchers/junit_launcher.htm
+SHA-256-Digest: 9JmPP0bt9Vu+BnIN4KZHKif0tbUCynYEJE0LJI7w9Z0=
+
+Name: reference/api/index-files/index-1.html
+SHA-256-Digest: k/ACr7Czt07t9ht66oBW17wmB7pBsKp8KgnfySLuIk0=
+
+Name: tasks/pde_compiler_options.htm
+SHA-256-Digest: h/YCjBQcz4vpwXr2q3OwFFuWkCsSbk/Eur3C3voOrAU=
+
+Name: guide/tools/editors/site_editor/archives.htm
+SHA-256-Digest: 5ywq2XxnGzrzQTkXTl/zPL4uRP0H0DxzEWVEDGsqpYA=
+
+Name: reference/api/org/eclipse/pde/ui/templates/class-use/AbstractTempl
+ ateSection.html
+SHA-256-Digest: TSTSNP2YQAQryeLPEu+OE949HmKg7AjwWNrZ2rC1MN8=
+
+Name: reference/api/org/eclipse/pde/ui/templates/OptionTemplateWizardPag
+ e.html
+SHA-256-Digest: PplBaL/OzgTLtPjgkAfMm+9K9z5nWp/MfHRVRHoi+Gw=
+
+Name: reference/api/org/eclipse/pde/core/class-use/IModelProviderEvent.h
+ tml
+SHA-256-Digest: 6hkOJYh/19ztfav1p76mm5xfdtK18NKa0MS+COhesto=
+
+Name: reference/api-tooling/images/remove-filter-qf.png
+SHA-256-Digest: /WMDxGyxuToKZK2ZadmkN9iNRfuwVOqvtr4QF00hEWE=
+
+Name: guide/images/new_wizards/bundlizer1.PNG
+SHA-256-Digest: TfTukBoq3eggNPJw7i7g7goqics3wnXg74VYDi/CQAo=
+
+Name: reference/api-tooling/quickfixes/ref-api-missing-baseline-qf.htm
+SHA-256-Digest: mMcTG/k++t2gbwkk2/e+U3vldBXV84YJzFwBFS6L6sg=
+
+Name: guide/images/preferences/target_preferences.png
+SHA-256-Digest: rhXAR8HhVk71DsbF08R43tJx+u5eQKYoRlhTlk33fXk=
+
+Name: guide/tools/target_shared/edit_target_arguments_tab.htm
+SHA-256-Digest: FwZQ8Ykq2ynXIaPSBfmZ3dB/ZYQWPLPqGHMKpGWrVOs=
+
+Name: guide/images/new_wizards/category_definition.png
+SHA-256-Digest: +94rITiUmNaMc3UMa5R/cRsSk7Qm8EQ5vmViboG4XMI=
+
+Name: reference/api/org/eclipse/pde/core/class-use/ModelChangedEvent.htm
+ l
+SHA-256-Digest: bSyEkQ8yZubL4rMe3/2Wid8zuJCUI/PC7ufF/95vf/Q=
+
+Name: tips/images/package-prefix.png
+SHA-256-Digest: rmnqy9xIBAJLS+klM3i73w9/L2p0Vf6QSj1cGkqgb38=
+
+Name: guide/images/toc_editor/anchor_details.png
+SHA-256-Digest: VG4ZPW9+nOxf6cLdGrULHQosXxfuj56lkue0FDVDJDg=
+
+Name: reference/api/org/eclipse/pde/launching/EclipseApplicationLaunchCo
+ nfiguration.html
+SHA-256-Digest: qP4HARSMTg91VxQIfDQH7GQZZBYYTJXdfv0xZP5eiic=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/BundlesTab.htm
+ l
+SHA-256-Digest: gBe1jDSYE3H2IPQuGBOZX+/sO768WbYel4vC0473RnQ=
+
+Name: guide/images/simple_cs_editor/section_introduction_master.png
+SHA-256-Digest: XtnINNpOBLRDN2kp6pqzojFYNHvZuHLEFdiSeIYwrL8=
+
+Name: guide/images/simple_cs_editor/section_step_view_2.png
+SHA-256-Digest: RJWgdrYUtTXhS9lYfMfgb4buh53mGA5QlifOalEeWw4=
+
+Name: reference/api/org/eclipse/pde/ui/target/ITargetLocationWizard.html
+SHA-256-Digest: WJGGngWBZOuRO398ltYEb6s7ZM1S/I9uprYxQqlIRUc=
+
+Name: guide/images/pde_actions/organize_manifest.png
+SHA-256-Digest: Ew1KwpR44CXY1+WHLP0q6TPncbNGU/ugf2QuA339BH8=
+
+Name: reference/api/org/eclipse/pde/core/build/class-use/IBuild.html
+SHA-256-Digest: EtpM1FNj8rnUJeFvCTgS1QmqHb2UfU0UTudrb0xQT9A=
+
+Name: reference/api/org/eclipse/pde/ui/target/class-use/ITargetLocationE
+ ditor.html
+SHA-256-Digest: mboK8YB+Krab9WBwUcd9z7SU1MymsvwEpZIiZYnM4N8=
+
+Name: guide/tools/project_wizards/new_project_wizards.htm
+SHA-256-Digest: 61NEu+40HmXE+nrvkNqcT+oKySJv7I9kA0YH1kCWgfc=
+
+Name: guide/images/schema_editor/section_general-information.png
+SHA-256-Digest: iW3GF2gxVFeuEByf2v7b4F2BILxOCfM74Vn+zJyVxTQ=
+
+Name: guide/images/site_editor/archives_mirrors.png
+SHA-256-Digest: NKOIGBMl4h+D1kp8BNOFCch6pl+hmMRp1uWorsErUXE=
+
+Name: reference/api/org/eclipse/pde/core/project/class-use/IPackageImpor
+ tDescription.html
+SHA-256-Digest: l6B1HsxwkJj5muIwlajNaZlm2KXa6MAU/rYJe7eMASI=
+
+Name: reference/api/index-files/index-11.html
+SHA-256-Digest: df9FSbjUNVozqu171G61pDeb4guOggQPjmNiKAfon4A=
+
+Name: guide/tools/target_shared/location_edit_installation_wizard.htm
+SHA-256-Digest: GhrkK9XS4OZQnvi6QhdrFV/QBAzo6PwvX6AjFQXL8wQ=
+
+Name: guide/tools/editors/simple_cs_editor/section_content.htm
+SHA-256-Digest: g7/xuqQe+PreW3g1Koli1xhNZxF2G2fk8DzFa3gz5VI=
+
+Name: reference/api/org/eclipse/pde/core/build/IBuildModel.html
+SHA-256-Digest: UfM72/9+n5x6rOxsPgjd+/bPu9cl7APB+xaZSJHC6/s=
+
+Name: guide/tools/editors/toc_editor/editor.htm
+SHA-256-Digest: ev0oa4Oc674gF0nl9/ZVEX/tZg+LO7rBqIyScdg38yw=
+
+Name: guide/images/simple_cs_editor/section_title_view.png
+SHA-256-Digest: YU5MYdIJ3rW4P1A3nTXD4vapwK1ckLYKJAJAEMnKc6M=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/package-summar
+ y.html
+SHA-256-Digest: VLNcz6YvAVBuUNOW1DJj96qRfSJOXttCUMm2WJg9Ewk=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/package-tree.html
+SHA-256-Digest: iMi2a+DXMIsbwpcRfQC73K4HhfAQQeo+Rp3p+Zd5NFU=
+
+Name: guide/tools/target_shared/location_preview.htm
+SHA-256-Digest: vLYaKFD/SGzyFyUwR2PceZvrbPF/uLGwGJDQ2qUPJOw=
+
+Name: reference/api/org/eclipse/pde/ui/templates/package-summary.html
+SHA-256-Digest: bS0n6T5qZHrThDGY6FtAvTBmsnqyT9XwHAQorqeK9Rk=
+
+Name: reference/api/index-files/index-8.html
+SHA-256-Digest: UdX4xCX+2wwcQriQwYb/xyVLPURlKbrTHf6qdH8YiRA=
+
+Name: guide/images/plugin_editor/xfriend.svg
+SHA-256-Digest: Mp3BTFKvwAVhEcP8FDaOZEZdmlfTFDll7StD1iVXaas=
+
+Name: reference/api/org/eclipse/pde/ui/IPluginFieldData.html
+SHA-256-Digest: I8Tc49jLUUI0oxMdADN0imIzVCWw3dyqUPe2CDF9xNA=
+
+Name: concepts/product.htm
+SHA-256-Digest: h+rvLvleMhV0/28iG/Ef7RC3GxHwJzXzyN/w150IH7k=
+
+Name: reference/extension-points/org_eclipse_pde_ui_targetLocationProvis
+ ioners.html
+SHA-256-Digest: mnUMCfvHHOyf0sAP1rI2iG2Qq9WCQ8xgNpi9GC2AoDs=
+
+Name: reference/api/constant-values.html
+SHA-256-Digest: /C7J89JrNXGMheo7Y4b4dgZ27LUL4vDEfEBAqY5cARk=
+
+Name: guide/images/product_editor/overview_exporting.png
+SHA-256-Digest: mDGPRkrlv/YGqzGDjXgtX3CzwocyS4DV2pDwNw2KsHM=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/class-use/OSGiSettingsTa
+ b.html
+SHA-256-Digest: y9/TiPuhRX/H5qybT3yzdr46kPqJRff8kDrqTRbDZYI=
+
+Name: reference/api/index-files/index-15.html
+SHA-256-Digest: OfOw6RdwbwE9m37TJyiLpYbBs+8YLllraEfHWZZ5y6c=
+
+Name: guide/schema.css
+SHA-256-Digest: Jibq5ycLtukYZtPkNZX2gS3YSV8KIM5uDJeBvsGouVc=
+
+Name: reference/extension-points/org_eclipse_pde_core_bundleClasspathRes
+ olvers.html
+SHA-256-Digest: 5GQUhjTiE2pfnQLszsLm4k/v98peMZ9SmJTiP8XUO0s=
+
+Name: guide/images/preferences/compilers_schemas.png
+SHA-256-Digest: 31keIBmyEugT7vfKGZPtBmMMxp+UhTbk7Llr8B3rgRk=
+
+Name: reference/api/org/eclipse/pde/ui/templates/NewPluginProjectFromTem
+ plateWizard.html
+SHA-256-Digest: swuteTRRzk+TG+mKuzB5JHw2Ze5cytruQqPwE47jIc8=
+
+Name: guide/images/target_shared/location_site_include.png
+SHA-256-Digest: m4Z9KWnj+XF/RDKXojZDWN1z6Sd1qHeNX+GIHLcthBw=
+
+Name: guide/tools/editors/simple_cs_editor/section_step.htm
+SHA-256-Digest: 2/ay6Y6/bk4K1KCQ4ZYzdfQEEv6s5JMUumkVxEPMBPg=
+
+Name: reference/api/org/eclipse/pde/core/project/IHostDescription.html
+SHA-256-Digest: 9ep1aK+w7vuwMvIQIKSd+FcCBobrGoSljzV6GVpEFoM=
+
+Name: guide/images/simple_cs_editor/section_sub-step_details.png
+SHA-256-Digest: KfgQLfA4yuDmMuc0PzYlw2XyE1AUzRNFgeHOcODnckI=
+
+Name: reference/api/org/eclipse/pde/core/plugin/TargetPlatform.html
+SHA-256-Digest: IOkdcJQiYtO0GHCC8/m+9JhUVw4VTYSPQS/8zxba2bY=
+
+Name: guide/images/target_shared/edit_target_locations_tab.png
+SHA-256-Digest: Qd9ddr5UoEc7Mi/BdrrQfdgaT4b30CasKWIxYBUh0Yg=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IExtensionsMod
+ el.html
+SHA-256-Digest: 8dYFetFKNJrWm3RwmM1jxdE7xsWoiq/AcIyOK8g+mSg=
+
+Name: guide/images/feature_editor/overview_general.png
+SHA-256-Digest: Q4nrwKBfWu3qvu2Fotk7W7nYDiJ48PLV966FoUknNeU=
+
+Name: guide/tools/export_wizards/export_plugins.htm
+SHA-256-Digest: JvuUJIBjmevwKP+tSos0y1TW9G3aDiJa/ssn+n/hh5o=
+
+Name: guide/images/schema_editor/elref_sc_obj.svg
+SHA-256-Digest: 7mcQLDOY9VtZiMl1qpjoynQUTut/o80Lu+Mm08KQkJc=
+
+Name: guide/images/schema_editor/section_attribute-details_4.png
+SHA-256-Digest: aJshpJP9S+d22SGkuzW5kGjweTmq+/Itqd6XeW/YLbE=
+
+Name: guide/images/export_wizards/jar_signing.png
+SHA-256-Digest: n2odJf1K1W9h3hperOId7kr8FQJS2ralmuGD/9Q8L2s=
+
+Name: reference/api/org/eclipse/pde/ui/templates/NewPluginTemplateWizard
+ .html
+SHA-256-Digest: EFVq5pHHcgtj/bE1r9KY+zc+pdsYCUxbwOHUdBrYhy8=
+
+Name: guide/tools/target_shared/location_edit_feature_wizard.htm
+SHA-256-Digest: W2lOH1RZXQ/yP2OaHtjdRCbYz1TEB8H6mjF/qvP93os=
+
+Name: guide/book.css
+SHA-256-Digest: ZfZh2HGkgh+9AoJ/go6wIzud4F/HWGHlxqJlIeKtJxk=
+
+Name: guide/tools/editors/ctx_help_editor/ctx_help_editor.htm
+SHA-256-Digest: 1eM7mNX7AOCZOgCDlg4mIPC8O5t3xR+VtX9s/i9M8Sk=
+
+Name: guide/tools/target_shared/location_add_features_wizard.htm
+SHA-256-Digest: 5U0mkRfRIEQi263+intFrZTPllKq6nkDkLrxS/0sKHE=
+
+Name: reference/api/org/eclipse/pde/core/target/ITargetPlatformService.h
+ tml
+SHA-256-Digest: dHwWuK0DIvsKRa8nfwW3syqjquKEvHyE6JMHyRhxhHo=
+
+Name: guide/images/views/plugin_image_view.png
+SHA-256-Digest: 67yCN0yVhRkt3OAHbmme+zzVEyJtU7sWJxzqvrqCUCw=
+
+Name: guide/tools/target_shared/edit_target_content_tab.htm
+SHA-256-Digest: KlhV+rcUF/I4Hs8MIRwaU/AXj3X7fAJ74g3xnvOT/gE=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPluginImport.
+ html
+SHA-256-Digest: 7v//PvhK5bvTHwM4yuN2slX4jkfvLA6i7gpMsxz2BEI=
+
+Name: reference/api/org/eclipse/pde/ui/target/package-summary.html
+SHA-256-Digest: qVJ/rjndtnB0THDNgIJ8Q6NgV/DZppIf+/bAUrgBtpA=
+
+Name: reference/extension-points/org_eclipse_pde_core_source.html
+SHA-256-Digest: vsV84UoGYSc02W9Z5d44ZhDAgAUkHPWTGzpva5qCtr0=
+
+Name: guide/images/launchers/launcher_junit_headless.PNG
+SHA-256-Digest: o67aV9pUE+08LRipACd0vluLWhA2Lqhnrg0Aa/RG13I=
+
+Name: reference/api/index-files/index-18.html
+SHA-256-Digest: ZgEIunzDgbZjZMxj3x9eN7FZ7I4sFvKz83GVBn6Gd1Q=
+
+Name: reference/api/resources/x.png
+SHA-256-Digest: G7b1e4kIh63I8PFpEgbanLzoushsx5Uj9BJkxeZzutk=
+
+Name: guide/tools/launchers/equinox_settings.htm
+SHA-256-Digest: 7qOWSPfEdt2LvAGfnhwTlTQE8i6azW6BKXqdknJmJjQ=
+
+Name: guide/images/launchers/launcher_eclipse_prototype_link_dialog.png
+SHA-256-Digest: roh/4z8RjWgMRw6BlhmptDd9W2JB+V3/l+2qiZCT4Lo=
+
+Name: reference/extension-points/org_eclipse_pde_ui_samples.html
+SHA-256-Digest: wQVlKMEObcydNdhVF9z9VucSAkUmu+drglpfbgGwdGI=
+
+Name: guide/tools/editors/manifest_editor/extensions.htm
+SHA-256-Digest: hgAEHtmp3yPCT5NetqCCbR7gRSwDSrQ2NCqFvNcIqmg=
+
+Name: guide/images/launchers/launcher_eclipse_configuration.png
+SHA-256-Digest: MWw+FwgIU/qTmnzQYiVjOq/m/23Yw4FrJvAFI0GRPhQ=
+
+Name: reference/api/org/eclipse/pde/core/project/package-use.html
+SHA-256-Digest: kY7Hv93qLQsKxZH4M1wROZICAmGMmhZtjJTDEcJT+Ws=
+
+Name: guide/images/ctx_help_editor/help_context_filled.png
+SHA-256-Digest: Obd0Vo+reYtGnexA8yLa93tpVu6aOjA6aGs1zTHxR3I=
+
+Name: guide/tools/editors/product_editor/splash.htm
+SHA-256-Digest: aR4K8MsXFIAeAENCt5jUbD6GtttC/otoNskh+ORrMUc=
+
+Name: plugin.properties
+SHA-256-Digest: wiTiHxrmi8XdL5+Et9FdLxJmJ5sHUFz0RfNlL1ULdLM=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/JUnitTabGroup.html
+SHA-256-Digest: eHNfKZt7xlnGxukW51pCjdfkZXII/lRYeefyIr5H5es=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/OSGiLauncherTabGroup.htm
+ l
+SHA-256-Digest: /I78cujtSg7GabzlGvOW8+sEy+4N2bPrUK3inku3RWY=
+
+Name: guide/images/new_wizards/target.PNG
+SHA-256-Digest: BexGmpQrbcR59cP+uXKZ6uasFLqpqkc56t3IVM5ohJk=
+
+Name: guide/images/simple_cs_editor/section_title_master.png
+SHA-256-Digest: OOv3EPrCBEWuPGDaelJJmz65EAbkREUae3wE71M7qeI=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IPlugin.html
+SHA-256-Digest: im/2l3sGvKORufxYDbqeJV7fwKNEZX2TxzzanAdyyQg=
+
+Name: guide/images/new_wizards/new_toc_wizard.png
+SHA-256-Digest: zfAOFjna/M+NE2EtasJ04tDJTbyTeQTGjeHEm8Pd2GQ=
+
+Name: guide/images/composite_cs_editor/cheatsheet_composite_obj.svg
+SHA-256-Digest: hYvuL16QDjEG8Zv+iVpOYPzoQl2ycJ7tFsxIiR1Gchk=
+
+Name: guide/images/target_editor/content_page_feature_mode.png
+SHA-256-Digest: UXiovjWivaB+mz8iiG+0f4j/PoMprW4s1ibNrkMDqXA=
+
+Name: reference/api/search.js
+SHA-256-Digest: iA60vK9ldj2HBxdbGWc9zX9JqKDTlGPGrhvIhyrri2g=
+
+Name: guide/tools/editors/product_editor/overview.htm
+SHA-256-Digest: K90Zeh46sEV2KCu4y8286DmKBgnG1vX6/3h61ouLexw=
+
+Name: tasks/pde_p2_featuremetadata.htm
+SHA-256-Digest: VR7QMzRTVwwgnTZvqF0l6DY37opquGMEbmEPBY/cXGk=
+
+Name: tasks/pde_shared_license.htm
+SHA-256-Digest: smeCdsw/jo0KwGxEjqhGdksAncmkuO0RJHNkQMq3wQo=
+
+Name: reference/api/org/eclipse/pde/api/tools/annotations/package-use.ht
+ ml
+SHA-256-Digest: 8MnM6/JMg3iPaBIpSGcwzYI0dvUFyV16Y5+SW7Ki4y0=
+
+Name: guide/tools/editors/manifest_editor/new_extension_wizard.htm
+SHA-256-Digest: XUn8vjCLo8N5glHmE7UrtHvABvoR3w1fecw/ds3unbY=
+
+Name: guide/images/feature_editor/overview_environments.png
+SHA-256-Digest: 64sASX0pLbEEDp6v2s2A5oGfnu9CXvjM+YwIacaAWa4=
+
+Name: guide/tools/preference_pages/target_platform.htm
+SHA-256-Digest: k6JxzEcdOVEK/Zs4hm24pSbaxECv/kMbQ8EYzlGYDNI=
+
+Name: reference/api-tooling/images/api-use-pattern-wizard-conversion-pag
+ e.png
+SHA-256-Digest: mXgXznVUNRovY2Zr6TRgofsOBJ/H8198GmNfBJrCU2U=
+
+Name: guide/images/import_wizards/plugin_import.png
+SHA-256-Digest: FP2+Lpe5t5kuV/qhkWKn6pGm0KJz7Drx4zgIzq4nX5I=
+
+Name: reference/api/index.html
+SHA-256-Digest: HlJbI6H+ZLgFNyMM/A+CuTHTrrp/9J93Zm0idVsGaCk=
+
+Name: guide/images/new_wizards/plugin_templates.PNG
+SHA-256-Digest: FlmATWoJrbiKYAeCFk/sXGyDKFpN/HEVBKDF7T5tb8g=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/IMatchRules.ht
+ ml
+SHA-256-Digest: 1fevzGT/HNeliwOEY96WRntCtegywZNIl9aa2ghENZE=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/PluginsTab.html
+SHA-256-Digest: z7Dc1MHtbyVFkVB5v2pzp3rVZNxz7fo34Taveh7br4Q=
+
+Name: tips/pde_tips.htm
+SHA-256-Digest: HhXkZhrvO6BO/I6KcNo1+td9itcoUKs3LgBa3NF0np0=
+
+Name: reference/api/org/eclipse/pde/core/plugin/class-use/PluginRegistry
+ .html
+SHA-256-Digest: pmLJxLRsbn2xIz+g285uPsRyW0fKaupcnTxCv9EkJto=
+
+Name: about.html
+SHA-256-Digest: ncO+WCNUIJ0JLCOl/ot53yopwTqvvtVu0qSgblesdYo=
+
+Name: reference/api/org/eclipse/pde/build/class-use/IAntScript.html
+SHA-256-Digest: oOMQmBCutEWfqMQdh4ooZJ3co9UR25D02kzKi0iWZj4=
+
+Name: guide/tools/editors/feature_editor/installation.htm
+SHA-256-Digest: vHvgu8wmxFgrFfkaDX1QpKwdh3LSzvUsBWL2pe7vTIk=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/PluginJUnitMainTab.html
+SHA-256-Digest: ViokDYX2tCJMeAlUPsTMReLM4DpK3WPYE8vdZ90rCfg=
+
+Name: guide/tools/editors/simple_cs_editor/section_commands.htm
+SHA-256-Digest: AOnQ1lMAipCnDccrJdkU3UuI/HwcJjfadTB0fBS5qFA=
+
+Name: guide/images/feature_editor/information_copyright.png
+SHA-256-Digest: jEgC8w6SncerhtJLGRW2pC2l6UvsLk2+AU5BCUSEfvI=
+
+Name: guide/tools/editors/category_editor/definition_page.htm
+SHA-256-Digest: 4G0gUS6lqYYQZLC9KwfeD2jjgrGJ2CBfNyp8UNjswZc=
+
+Name: guide/images/access_restrictions/content_assist.png
+SHA-256-Digest: BOVMyGPZ/WCWN0Ku6piBpBzADD0V/uhremSFLjons2M=
+
+Name: reference/extension-points/org_eclipse_pde_ui_osgiFrameworks.html
+SHA-256-Digest: sZPSRAHeid3AWHsSHMpvrOE6aS+P61roeCcgnvupI30=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/EclipseLaunchShortcut.ht
+ ml
+SHA-256-Digest: JKCHyh7+14JrtUlK9nIXqJkeAuoZFqwLpcTmHeXAXJI=
+
+Name: reference/api/org/eclipse/pde/ui/launcher/ConfigurationTab.html
+SHA-256-Digest: D3ZPB0OchLmMBf1PbUDihkD3JaTLRfDsnAB/eHzLJ04=
+
+Name: guide/tools/export_wizards/export_target.htm
+SHA-256-Digest: evBpFqA+6hwHpFqtzWak7W/Cj9djmDmf/kSqbK14DL0=
+
+Name: guide/images/product_editor/splash_custom.png
+SHA-256-Digest: SHjf+7pEkax9N/l5lfW2uRMmoyb3dYJYcDsygUjKiA8=
+
